@@ -65,7 +65,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -12.078148,
+    "lng": -77.039988,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Nacional Edgardo Rebagliati Martins"
+   },
    "certs": [
     {
      "level": "other",

@@ -11,7 +11,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -31.967636,
+    "lng": 115.815284,
+    "source": "osm_hospital_name_match",
+    "osmName": "Sir Charles Gairdner Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -65,7 +70,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -37.920009,
+    "lng": 145.123573,
+    "source": "osm_hospital_name_match",
+    "osmName": "Monash Medical Centre, Clayton Campus"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",

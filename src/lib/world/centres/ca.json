@@ -38,7 +38,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 42.404877,
+    "lng": -82.194051,
+    "source": "osm_hospital_name_match",
+    "osmName": "Chatham-Kent Health Alliance - Chatham Site"
+   },
    "certs": [
     {
      "level": "primary",
@@ -65,7 +70,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 42.308474,
+    "lng": -83.032042,
+    "source": "osm_hospital_name_match",
+    "osmName": "Windsor Regional Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -146,7 +156,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 43.36806,
+    "lng": -80.996809,
+    "source": "osm_hospital_name_match",
+    "osmName": "Stratford General Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -281,7 +296,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 42.763168,
+    "lng": -81.180365,
+    "source": "osm_hospital_name_match",
+    "osmName": "St Thomas-Elgin General Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -389,7 +409,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 44.414904,
+    "lng": -79.663041,
+    "source": "osm_hospital_name_match",
+    "osmName": "Royal Victoria Regional Health Centre"
+   },
    "certs": [
     {
      "level": "primary",
@@ -524,7 +549,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 44.299639,
+    "lng": -78.348126,
+    "source": "osm_hospital_name_match",
+    "osmName": "Peterborough Regional Health Centre"
+   },
    "certs": [
     {
      "level": "primary",
@@ -605,7 +635,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 45.030677,
+    "lng": -74.718063,
+    "source": "osm_hospital_name_match",
+    "osmName": "Cornwall Community Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -632,7 +667,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 45.814732,
+    "lng": -77.107047,
+    "source": "osm_hospital_name_match",
+    "osmName": "Pembroke Regional Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -686,7 +726,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 46.466989,
+    "lng": -80.99649,
+    "source": "osm_hospital_name_match",
+    "osmName": "Health Sciences North"
+   },
    "certs": [
     {
      "level": "comprehensive",
@@ -713,7 +758,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 46.334882,
+    "lng": -79.499002,
+    "source": "osm_hospital_name_match",
+    "osmName": "North Bay Regional Health Centre"
+   },
    "certs": [
     {
      "level": "primary",
@@ -740,7 +790,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 46.548209,
+    "lng": -84.311455,
+    "source": "osm_hospital_name_match",
+    "osmName": "Sault Area Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -767,7 +822,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 48.487733,
+    "lng": -81.314199,
+    "source": "osm_hospital_name_match",
+    "osmName": "Timmins and District Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -794,7 +854,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 48.423537,
+    "lng": -89.269594,
+    "source": "osm_hospital_name_match",
+    "osmName": "Thunder Bay Regional Health Sciences Centre"
+   },
    "certs": [
     {
      "level": "comprehensive",
@@ -821,7 +886,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.261843,
+    "lng": -123.122669,
+    "source": "osm_hospital_name_match",
+    "osmName": "Vancouver General Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -848,7 +918,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.320978,
+    "lng": -123.067672,
+    "source": "osm_hospital_name_match",
+    "osmName": "Lions Gate Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -875,7 +950,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.850865,
+    "lng": -124.518327,
+    "source": "osm_hospital_name_match",
+    "osmName": "qathet General Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -902,7 +982,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.475723,
+    "lng": -123.749441,
+    "source": "osm_hospital_name_match",
+    "osmName": "Sechelt Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -929,7 +1014,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 52.137438,
+    "lng": -122.144256,
+    "source": "osm_hospital_name_match",
+    "osmName": "Cariboo Memorial Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -956,7 +1046,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 50.669478,
+    "lng": -120.334429,
+    "source": "osm_hospital_name_match",
+    "osmName": "Royal Inland Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -983,7 +1078,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 50.704242,
+    "lng": -119.274406,
+    "source": "osm_hospital_name_match",
+    "osmName": "Shuswap Lake General Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1010,7 +1110,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 50.2565,
+    "lng": -119.271329,
+    "source": "osm_hospital_name_match",
+    "osmName": "Vernon Jubilee Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1037,7 +1142,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.874053,
+    "lng": -119.493269,
+    "source": "osm_hospital_name_match",
+    "osmName": "Kelowna General Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1064,7 +1174,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.481665,
+    "lng": -119.577337,
+    "source": "osm_hospital_name_match",
+    "osmName": "Penticton Regional Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1091,7 +1206,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.494989,
+    "lng": -117.285081,
+    "source": "osm_hospital_name_match",
+    "osmName": "Kootenay Lake Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1118,7 +1238,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.103305,
+    "lng": -117.7015,
+    "source": "osm_hospital_name_match",
+    "osmName": "Kootenay Boundary Regional Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1145,7 +1270,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.512493,
+    "lng": -115.750135,
+    "source": "osm_hospital_name_match",
+    "osmName": "East Kootenay Regional Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1172,7 +1302,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.912802,
+    "lng": -122.765019,
+    "source": "osm_hospital_name_match",
+    "osmName": "University Hospital of Northern British Columbia"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1226,7 +1361,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.511943,
+    "lng": -128.596408,
+    "source": "osm_hospital_name_match",
+    "osmName": "Ksyen Regional Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1253,7 +1393,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.30484,
+    "lng": -130.330281,
+    "source": "osm_hospital_name_match",
+    "osmName": "Prince Rupert Regional Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1280,7 +1425,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.785043,
+    "lng": -127.163057,
+    "source": "osm_hospital_name_match",
+    "osmName": "Bulkley Valley District Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1307,7 +1457,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 56.255705,
+    "lng": -120.817382,
+    "source": "osm_hospital_name_match",
+    "osmName": "Fort St. John Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1334,7 +1489,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 55.749694,
+    "lng": -120.235725,
+    "source": "osm_hospital_name_match",
+    "osmName": "Dawson Creek and District Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1361,7 +1521,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 48.466551,
+    "lng": -123.432255,
+    "source": "osm_hospital_name_match",
+    "osmName": "Victoria General Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1388,7 +1553,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.248505,
+    "lng": -124.782169,
+    "source": "osm_hospital_name_match",
+    "osmName": "West Coast General Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1415,7 +1585,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 49.184827,
+    "lng": -123.96985,
+    "source": "osm_hospital_name_match",
+    "osmName": "Nanaimo Regional General Hospital"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1469,7 +1644,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 51.065162,
+    "lng": -114.134939,
+    "source": "osm_hospital_name_match",
+    "osmName": "Foothills Medical Centre"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -1496,7 +1676,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.520541,
+    "lng": -113.5232,
+    "source": "osm_hospital_name_match",
+    "osmName": "University of Alberta Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",

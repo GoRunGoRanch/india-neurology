@@ -11,7 +11,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.440632,
+    "lng": -3.719911,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario Clínico San Carlos"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -38,7 +43,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.419688,
+    "lng": -3.671136,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital General Universitario Gregorio Marañón."
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -92,7 +102,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.434016,
+    "lng": -3.675753,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario de la Princesa"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -119,7 +134,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.487328,
+    "lng": -3.693866,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario Ramón y Cajal."
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -146,7 +166,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.376385,
+    "lng": -3.698059,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario 12 de Octubre"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -173,7 +198,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.450286,
+    "lng": -3.8737,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario Puerta de Hierro Majadahonda"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -254,7 +284,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.510129,
+    "lng": -3.347488,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario Príncipe de Asturias"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -281,7 +316,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.31269,
+    "lng": -3.742631,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario de Getafe"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -308,7 +348,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.438837,
+    "lng": -3.71928,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Fundación Jiménez Díaz"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -389,7 +434,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 38.363464,
+    "lng": -0.486033,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital General Universitario de Alicante"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -605,7 +655,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 39.641208,
+    "lng": -0.619301,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital de Llíria"
+   },
    "certs": [
     {
      "level": "other",
@@ -767,7 +822,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 38.83384,
+    "lng": 0.059858,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital de Dénia"
+   },
    "certs": [
     {
      "level": "other",
@@ -929,7 +989,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 39.485582,
+    "lng": -0.452913,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital de Manises"
+   },
    "certs": [
     {
      "level": "other",
@@ -983,7 +1048,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 37.96353,
+    "lng": -0.715503,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario de Torrevieja"
+   },
    "certs": [
     {
      "level": "other",
@@ -1010,7 +1080,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 41.634557,
+    "lng": -0.899798,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario Miguel Servet"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -1037,7 +1112,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 41.643263,
+    "lng": -0.903415,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Clínico Universitario Lozano Blesa"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -1064,7 +1144,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 41.692113,
+    "lng": -0.861048,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Royo Villanova"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -1091,7 +1176,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 42.131783,
+    "lng": -0.420211,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario San Jorge"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -1118,7 +1208,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 40.333065,
+    "lng": -1.107233,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Obispo Polanco"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -1199,7 +1294,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 41.336234,
+    "lng": -1.646022,
+    "source": "osm_hospital_name_match",
+    "osmName": "Ernest Lluch"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -1253,7 +1353,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 42.618675,
+    "lng": -5.572762,
+    "source": "osm_hospital_name_match",
+    "osmName": "Complejo Asistencial Universitario de León"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -1280,7 +1385,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 41.655982,
+    "lng": -4.71874,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Clínico Universitario de Valladolid"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -1361,7 +1471,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 41.629681,
+    "lng": -4.713905,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Universitario Río Hortega"
+   },
    "certs": [
     {
      "level": "primary",
@@ -1523,7 +1638,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 41.669654,
+    "lng": -3.691586,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Santos Reyes"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -1847,7 +1967,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 39.964654,
+    "lng": -4.807383,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Nuestra Señora del Prado"
+   },
    "certs": [
     {
      "level": "other",
@@ -1982,7 +2107,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 42.188819,
+    "lng": -8.712985,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Álvaro Cunqueiro"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -2009,7 +2139,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 42.451159,
+    "lng": -2.426991,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital San Pedro"
+   },
    "certs": [
     {
      "level": "stroke_unit",

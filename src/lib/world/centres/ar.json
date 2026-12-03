@@ -848,7 +848,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -35.439532,
+    "lng": -58.806917,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Zenón Videla Dorna"
+   },
    "certs": [
     {
      "level": "other",
@@ -1118,7 +1123,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -35.475485,
+    "lng": -69.589495,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Regional Malargüe"
+   },
    "certs": [
     {
      "level": "other",

@@ -11,7 +11,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 4.571508,
+    "lng": -74.128247,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital El Tunal"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",

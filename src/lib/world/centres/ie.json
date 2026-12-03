@@ -11,7 +11,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.389487,
+    "lng": -6.224729,
+    "source": "osm_hospital_name_match",
+    "osmName": "Beaumont Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -38,7 +43,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 51.883383,
+    "lng": -8.512066,
+    "source": "osm_hospital_name_match",
+    "osmName": "Cork University Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -65,7 +75,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 51.676273,
+    "lng": -9.450125,
+    "source": "osm_hospital_name_match",
+    "osmName": "Bantry General Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -92,7 +107,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.001041,
+    "lng": -7.371811,
+    "source": "osm_hospital_name_match",
+    "osmName": "Cavan General Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -119,7 +139,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.388968,
+    "lng": -6.367838,
+    "source": "osm_hospital_name_match",
+    "osmName": "Connolly Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -146,7 +171,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.960163,
+    "lng": -7.734739,
+    "source": "osm_hospital_name_match",
+    "osmName": "Letterkenny University Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -173,7 +203,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.359047,
+    "lng": -6.266767,
+    "source": "osm_hospital_name_match",
+    "osmName": "Mater Misericordiae University Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -200,7 +235,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.850752,
+    "lng": -9.302294,
+    "source": "osm_hospital_name_match",
+    "osmName": "Mayo University Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -227,7 +267,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 51.898928,
+    "lng": -8.48241,
+    "source": "osm_hospital_name_match",
+    "osmName": "Mercy University Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -254,7 +299,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.211413,
+    "lng": -6.661404,
+    "source": "osm_hospital_name_match",
+    "osmName": "Naas General Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -281,7 +331,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.722136,
+    "lng": -6.354292,
+    "source": "osm_hospital_name_match",
+    "osmName": "Our Lady of Lourdes Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -308,7 +363,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.326692,
+    "lng": -8.23579,
+    "source": "osm_hospital_name_match",
+    "osmName": "Portiuncula University Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -362,7 +422,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.275087,
+    "lng": -8.464445,
+    "source": "osm_hospital_name_match",
+    "osmName": "Sligo University Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -389,7 +454,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.340122,
+    "lng": -6.295578,
+    "source": "osm_hospital_name_match",
+    "osmName": "St. James's Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -443,7 +513,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.316842,
+    "lng": -6.212796,
+    "source": "osm_hospital_name_match",
+    "osmName": "St Vincent's University Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -470,7 +545,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.291198,
+    "lng": -6.378878,
+    "source": "osm_hospital_name_match",
+    "osmName": "Tallaght University Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -524,7 +604,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 53.276964,
+    "lng": -9.066682,
+    "source": "osm_hospital_name_match",
+    "osmName": "University Hospital Galway"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -551,7 +636,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 52.265834,
+    "lng": -9.687282,
+    "source": "osm_hospital_name_match",
+    "osmName": "University Hospital Kerry"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -578,7 +668,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 52.634211,
+    "lng": -8.653155,
+    "source": "osm_hospital_name_match",
+    "osmName": "University Hospital Limerick"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -605,7 +700,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 52.249007,
+    "lng": -7.078098,
+    "source": "osm_hospital_name_match",
+    "osmName": "University Hospital Waterford"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -632,7 +732,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 52.343168,
+    "lng": -6.483022,
+    "source": "osm_hospital_name_match",
+    "osmName": "Wexford General Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",

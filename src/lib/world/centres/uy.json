@@ -92,7 +92,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -34.899559,
+    "lng": -56.160086,
+    "source": "osm_hospital_name_match",
+    "osmName": "Sanatorio Americano"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -227,7 +232,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -30.395297,
+    "lng": -56.461478,
+    "source": "osm_hospital_name_match",
+    "osmName": "GREMEDA"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -443,7 +453,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -33.517305,
+    "lng": -56.900774,
+    "source": "osm_hospital_name_match",
+    "osmName": "Comeflo"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -578,7 +593,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -34.914326,
+    "lng": -54.961956,
+    "source": "osm_hospital_name_match",
+    "osmName": "Sanatorio Mautone"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -605,7 +625,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -34.906092,
+    "lng": -54.967189,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital de Maldonado"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -767,7 +792,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -33.873379,
+    "lng": -57.371992,
+    "source": "osm_hospital_name_match",
+    "osmName": "CAMS"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -848,7 +878,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -34.908353,
+    "lng": -56.211864,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Maciel"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -875,7 +910,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -34.868564,
+    "lng": -56.160756,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Policial"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -902,7 +942,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -34.884564,
+    "lng": -56.154057,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Militar"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -929,7 +974,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -34.894575,
+    "lng": -56.162543,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Británico"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",
@@ -956,7 +1006,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -34.875064,
+    "lng": -56.13843,
+    "source": "osm_hospital_name_match",
+    "osmName": "Hospital Pasteur"
+   },
    "certs": [
     {
      "level": "acute_stroke_ready",

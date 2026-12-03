@@ -11,7 +11,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -36.859682,
+    "lng": 174.769798,
+    "source": "osm_hospital_name_match",
+    "osmName": "Auckland City Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -38,7 +43,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -41.308888,
+    "lng": 174.780241,
+    "source": "osm_hospital_name_match",
+    "osmName": "Wellington Regional Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -65,7 +75,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": -43.533769,
+    "lng": 172.625227,
+    "source": "osm_hospital_name_match",
+    "osmName": "Christchurch Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",

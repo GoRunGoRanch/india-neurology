@@ -11,7 +11,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.594784,
+    "lng": -5.954943,
+    "source": "osm_hospital_name_match",
+    "osmName": "Royal Victoria Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -65,7 +70,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 55.124393,
+    "lng": -6.650953,
+    "source": "osm_hospital_name_match",
+    "osmName": "Causeway Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -92,7 +102,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.597232,
+    "lng": -5.811034,
+    "source": "osm_hospital_name_match",
+    "osmName": "Ulster Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -146,7 +161,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.986367,
+    "lng": -7.291514,
+    "source": "osm_hospital_name_match",
+    "osmName": "Altnagelvin Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -173,7 +193,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 54.36658,
+    "lng": -7.637936,
+    "source": "osm_hospital_name_match",
+    "osmName": "South West Acute Hospital"
+   },
    "certs": [
     {
      "level": "stroke_unit",
@@ -200,7 +225,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 51.506906,
+    "lng": -3.189461,
+    "source": "osm_hospital_name_match",
+    "osmName": "University Hospital of Wales"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
@@ -227,7 +257,12 @@
    "phone": null,
    "emergencyDepartment": null,
    "cmsId": null,
-   "pin": null,
+   "pin": {
+    "lat": 51.496916,
+    "lng": -2.591422,
+    "source": "osm_hospital_name_match",
+    "osmName": "Southmead Hospital"
+   },
    "certs": [
     {
      "level": "thrombectomy_capable",
