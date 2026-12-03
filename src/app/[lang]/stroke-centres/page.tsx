@@ -8,7 +8,7 @@ import { CandidateNotice } from "@/components/Trust";
 import { confirms, fetchApprovedAttestations, latestByHospital, readiness, type PublicAttestation } from "@/lib/attestation";
 import { repository } from "@/lib/data/repository";
 import type { Facility } from "@/lib/data/types";
-import { getDictionary, type Locale } from "@/lib/i18n";
+import { COUNTRY_LANGUAGES, LANGUAGE_NAMES, getDictionary, type Locale } from "@/lib/i18n";
 import { site } from "@/lib/site";
 import { findCity } from "@/lib/taxonomy";
 import { COUNTRIES, VA_EMERGENCY_GUIDANCE_URL, VA_HOSPITALS, VA_SOURCE, countryFromHeader, isCountry, type Country } from "@/lib/world";
@@ -91,6 +91,18 @@ export default async function StrokeCentresPage({ params, searchParams }: Props)
           </Link>
         ))}
       </nav>
+
+      {country !== "other" && (
+        <p className="flex flex-wrap items-center gap-2 text-sm" aria-label={t.nav.language} data-no-en>
+          <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4 text-ink-muted" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18" /></svg>
+          {COUNTRY_LANGUAGES[country].map((l) => (
+            <Link key={l} href={`/${l}/stroke-centres?country=${country}`} lang={l} aria-current={l === lang ? "true" : undefined}
+              className={`rounded-full border px-3 py-1 ${l === lang ? "border-go-600 bg-go-600 text-white" : "border-slate-300 bg-white hover:border-go-400"}`}>
+              {LANGUAGE_NAMES[l].native}
+            </Link>
+          ))}
+        </p>
+      )}
 
       {country === "in" && <IndiaMap lang={lang} t={t} attestations={attestations} />}
       {country === "us" && (

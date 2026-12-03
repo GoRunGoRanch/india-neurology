@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { toEnglish } from "@/lib/i18n/bilingual";
-import { SCRIPT_PATTERN, getDictionary, locales, type Locale } from "@/lib/i18n";
+import { COUNTRY_LANGUAGES, SCRIPT_PATTERN, getDictionary, isCaptioned, locales, type Captioned, type Locale } from "@/lib/i18n";
 import en from "@/lib/i18n/en";
 import source from "@/lib/i18n/labels/_source.json";
 import { site } from "@/lib/site";
@@ -19,11 +19,10 @@ function strings(v: unknown): string[] {
 }
 
 const others = locales.filter((l): l is Exclude<Locale, "en"> => l !== "en");
+const captioned = locales.filter(isCaptioned);
 
 describe.each(others)("%s", (l) => {
   const dict = getDictionary(l);
-  const script = new RegExp(SCRIPT_PATTERN[l]);
-  const pairs = new Map(toEnglish(l));
 
   it("has the English key structure and no empty strings", () => {
     expect(shape(dict)).toEqual(shape(en));
@@ -32,9 +31,30 @@ describe.each(others)("%s", (l) => {
   it("keeps the emergency numbers wherever English has them", () => {
     const e = strings(en), t = strings(dict);
     e.forEach((s, i) => {
-      for (const n of ["108", "112"]) if (s.includes(n)) expect(t[i], s).toContain(n);
+      for (const n of ["108", "112", "911"]) if (s.includes(n)) expect(t[i], s).toContain(n);
     });
   });
+  it("is translated, not copied from English", () => {
+    const e = strings(en), t = strings(dict);
+    const same = t.filter((s, i) => s === e[i] && /[a-z]{4,} [a-z]{4,}/.test(s));
+    expect(same.length, same.slice(0, 5).join(" | ")).toBeLessThan(e.length * 0.03);
+  });
+  it("labels every condition and service in this language, and names the site", () => {
+    for (const x of [...CONDITIONS, ...SERVICES]) expect(x.name[l].trim()).not.toBe("");
+    expect(site.name[l]).toContain("KneeTie");
+  });
+});
+
+it("every language belongs to a mapped country", () => {
+  const offered = new Set<string>(Object.values(COUNTRY_LANGUAGES).flat());
+  for (const l of locales) expect(offered.has(l), l).toBe(true);
+});
+
+describe.each(captioned)("%s captions", (l: Captioned) => {
+  const dict = getDictionary(l);
+  const script = new RegExp(SCRIPT_PATTERN[l]);
+  const pairs = new Map(toEnglish(l));
+
   it("has English for every translated UI string", () => {
     expect(strings(dict).filter((s) => script.test(s) && !pairs.has(s.trim()))).toEqual([]);
   });
@@ -43,7 +63,6 @@ describe.each(others)("%s", (l) => {
       // Pure acronyms (MRI, EEG) may stay in Latin letters; everything else is translated.
       if (!/^[A-Z]{2,}\b/.test(x.name.en)) expect(script.test(x.name[l]), `${x.name.en} in ${l}`).toBe(true);
     }
-    expect(site.name[l]).toContain("KneeTie");
   });
   it("English captions contain none of the script", () => {
     for (const e of pairs.values()) expect(script.test(e)).toBe(false);

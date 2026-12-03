@@ -1,13 +1,14 @@
 "use client";
 
 import { usePathname, useRouter } from "next/navigation";
-import { LANGUAGE_NAMES, locales, type Locale } from "@/lib/i18n/config";
+import { COUNTRY_LANGUAGES, LANGUAGE_NAMES, type Locale, type MappedCountry } from "@/lib/i18n/config";
 
 /**
- * Language menu. Each option shows the language in its own script plus its English name, because
+ * Language menu, grouped by country: English (used worldwide) first, then each mapped country's own
+ * languages. Each option shows the language in its own script plus its English name, because
  * dropdown options can't carry the English caption line other text gets.
  */
-export function LanguageToggle({ lang, label }: { lang: Locale; label: string }) {
+export function LanguageToggle({ lang, label, countries }: { lang: Locale; label: string; countries: Record<MappedCountry, string> }) {
   const router = useRouter();
   const pathname = usePathname() ?? `/${lang}`;
   const rest = pathname.split("/").slice(2).join("/");
@@ -29,10 +30,13 @@ export function LanguageToggle({ lang, label }: { lang: Locale; label: string })
         }}
         className="rounded-xl border border-slate-300 bg-white px-2 py-1.5 font-medium"
       >
-        {locales.map((l) => (
-          <option key={l} value={l} lang={l}>
-            {l === "en" ? "English" : `${LANGUAGE_NAMES[l].native} · ${LANGUAGE_NAMES[l].en}`}
-          </option>
+        <option value="en" lang="en">English</option>
+        {(Object.keys(COUNTRY_LANGUAGES) as MappedCountry[]).map((c) => (
+          <optgroup key={c} label={countries[c]}>
+            {COUNTRY_LANGUAGES[c].filter((l) => l !== "en").map((l) => (
+              <option key={l} value={l} lang={l}>{`${LANGUAGE_NAMES[l].native} · ${LANGUAGE_NAMES[l].en}`}</option>
+            ))}
+          </optgroup>
         ))}
       </select>
     </label>

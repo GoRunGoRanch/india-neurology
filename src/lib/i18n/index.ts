@@ -1,6 +1,7 @@
 import bn from "./bn";
 import type { Locale } from "./config";
 import en, { type Dictionary } from "./en";
+import es from "./es";
 import hi from "./hi";
 import kn from "./kn";
 import mr from "./mr";
@@ -10,7 +11,7 @@ import te from "./te";
 export * from "./config";
 export type { Dictionary };
 
-const dictionaries: Record<Locale, Dictionary> = { en, hi, mr, bn, ta, te, kn };
+const dictionaries: Record<Locale, Dictionary> = { en, hi, mr, bn, ta, te, kn, es };
 
 export function getDictionary(locale: Locale): Dictionary {
   return dictionaries[locale];

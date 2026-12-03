@@ -1,11 +1,10 @@
 import { CARE_CONTENT } from "../content/care";
 import { site } from "../site";
 import { CONDITIONS, FACILITY_TYPES, SERVICES, SPECIALTIES, STATES } from "../taxonomy";
-import { LANGUAGE_NAMES, SCRIPT_PATTERN, locales, type Locale } from "./config";
+import { LANGUAGE_NAMES, SCRIPT_PATTERN, locales, type Captioned } from "./config";
 import en from "./en";
 import { getDictionary } from "./index";
 
-type Captioned = Exclude<Locale, "en">;
 
 /** Walks two parallel structures and collects [translated, english] string pairs. */
 function parallel(e: unknown, t: unknown, script: RegExp, out: Map<string, string>) {

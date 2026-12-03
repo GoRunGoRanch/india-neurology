@@ -7,7 +7,7 @@ import { BilingualCaptions } from "@/components/BilingualCaptions";
 import { EmergencyBar } from "@/components/EmergencyBar";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { SCRIPT_PATTERN, getDictionary, isLocale, locales, type Locale } from "@/lib/i18n";
+import { LANGUAGE_REGION, SCRIPT_PATTERN, getDictionary, hreflang, isCaptioned, isLocale, locales, type Locale } from "@/lib/i18n";
 import { toEnglish } from "@/lib/i18n/bilingual";
 import { site } from "@/lib/site";
 
@@ -27,6 +27,7 @@ const SCRIPT_FONT: Record<Locale, { className: string; stack: string }> = {
   ta: { className: taml.variable, stack: "var(--font-latin), var(--font-taml)" },
   te: { className: telu.variable, stack: "var(--font-latin), var(--font-telu)" },
   kn: { className: knda.variable, stack: "var(--font-latin), var(--font-knda)" },
+  es: { className: "", stack: "var(--font-latin)" },
 };
 
 export function generateStaticParams() {
@@ -40,8 +41,8 @@ export function generateMetadata({ params }: { params: { lang: string } }): Meta
     metadataBase: new URL(site.url),
     title: { default: site.name[params.lang], template: `%s · ${site.name[params.lang]}` },
     description: t.meta.description,
-    alternates: { languages: Object.fromEntries(locales.map((l) => [l, `/${l}`])) },
-    openGraph: { siteName: site.name[params.lang], locale: `${params.lang}_IN`, type: "website" },
+    alternates: { languages: Object.fromEntries(locales.map((l) => [hreflang(l), `/${l}`])) },
+    openGraph: { siteName: site.name[params.lang], locale: `${params.lang}_${LANGUAGE_REGION[params.lang] ?? "US"}`, type: "website" },
   };
 }
 
@@ -62,7 +63,7 @@ export default function LangLayout({ children, params }: { children: ReactNode; 
         <SiteHeader t={t} lang={lang} />
         <main id="main">{children}</main>
         <SiteFooter t={t} lang={lang} />
-        {lang !== "en" && <BilingualCaptions pairs={toEnglish(lang)} script={SCRIPT_PATTERN[lang]} />}
+        {isCaptioned(lang) && <BilingualCaptions pairs={toEnglish(lang)} script={SCRIPT_PATTERN[lang]} />}
       </body>
     </html>
   );

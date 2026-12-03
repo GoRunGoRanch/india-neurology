@@ -49,7 +49,7 @@ const en = {
     translationPending: "The translation of this section is pending review. Showing English.",
   },
   home: {
-    eyebrow: "Free • Verified-first • English and 6 Indian languages",
+    eyebrow: "Free • Verified-first • Each country in its own languages",
     title: "Find Neurological Care Across India",
     subtitle:
       "Search neurologists, hospitals and rehabilitation centres by state and city, and learn the warning signs of stroke and other brain and nerve conditions.",
@@ -265,7 +265,7 @@ const en = {
   about: {
     title: "About this directory",
     mission:
-      "KneeTie GoRunGo is building the World Stroke Map: a free, simple map that shows anyone, anywhere, which nearby hospitals can treat a stroke. For every hospital it aims to show six things: clot-busting medicine (tenecteplase or alteplase, or neither), CT of the brain without contrast, CT angiogram of the head and neck, CT perfusion, an MRI-based wake-up stroke protocol, and whether it can remove a clot (thrombectomy) or must transfer patients for it. It covers government and private hospitals, including the US Veterans Health Administration (VA), so patients, families, Veterans and ambulance crews know where they are going. Every fact shows its source and who confirmed it, and every page puts calling the local emergency number first. We provide education, not personal diagnosis.",
+      "KneeTie GoRunGo is building the World Stroke Map: a free, simple map that shows anyone, anywhere, which nearby hospitals can treat a stroke. For every hospital it aims to show six things: clot-busting medicine (tenecteplase or alteplase, or neither), CT of the brain without contrast, CT angiogram of the head and neck, CT perfusion, an MRI-based wake-up stroke protocol, and whether it can remove a clot (thrombectomy) or must transfer patients for it. It covers government and private hospitals, including the US Veterans Health Administration (VA), so patients, families, Veterans and ambulance crews know where they are going. Every fact shows its source and who confirmed it, and every page puts calling the local emergency number first. Each country gets the map in its own languages: India today in English and six Indian languages, the United States in English and Spanish, and every new country in the languages its people speak. We provide education, not personal diagnosis.",
     editorialTitle: "Editorial policy",
     editorial:
       "Medical pages are written in plain language and reviewed by a qualified clinician. Each page shows its reviewer and review date, and is re-reviewed on a schedule.",
