@@ -1,0 +1,653 @@
+{
+ "country": "IE",
+ "centres": [
+  {
+   "id": "ie-beaumont-hospital",
+   "name": "Beaumont Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "designated EVT centres",
+     "source": "NOCA – Irish National Audit of Stroke: National Thrombectomy Report 2025",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/985c77a642/irish-national-audit-of-stroke_national-thrombectomy-report-2025-final.pdf",
+      "excerpt": "Ireland’s National Thrombectomy Service is delivered through two designated EVT centres – Beaumont Hospital and Cork University Hospital",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-cork-university-hospital",
+   "name": "Cork University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "designated EVT centres",
+     "source": "NOCA – Irish National Audit of Stroke: National Thrombectomy Report 2025",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/985c77a642/irish-national-audit-of-stroke_national-thrombectomy-report-2025-final.pdf",
+      "excerpt": "Ireland’s National Thrombectomy Service is delivered through two designated EVT centres – Beaumont Hospital and Cork University Hospital",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-bantry-general-hospital",
+   "name": "Bantry General Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Bantry General Hospital 79 100.0% 66 83.5% 13 16.5%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-cavan-general-hospital",
+   "name": "Cavan General Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Cavan General Hospital 149 100.0% 118 79.2% 31 20.8%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-connolly-hospital",
+   "name": "Connolly Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Connolly Hospital 311 100.0% 229 73.6% 82 26.4%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-letterkenny-university-hospital",
+   "name": "Letterkenny University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Letterkenny University Hospital 226 100.0% 186 82.3% 40 17.7%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-mater-misericordiae-university-hospital",
+   "name": "Mater Misericordiae University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Mater Misericordiae University Hospital 338 100.0% 247 73.1% 91 26.9%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-mayo-university-hospital",
+   "name": "Mayo University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Mayo University Hospital 184 100.0% 171 92.9% 13 7.1%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-mercy-university-hospital",
+   "name": "Mercy University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Mercy University Hospital 82 100.0% 72 87.8% 10 12.2%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-naas-general-hospital",
+   "name": "Naas General Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Naas General Hospital 189 100.0% 155 82.0% 34 18.0%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-our-lady-of-lourdes-hospital-drogheda",
+   "name": "Our Lady of Lourdes Hospital Drogheda",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Our Lady of Lourdes Hospital Drogheda 294 100.0% 253 86.1% 41 13.9%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-portiuncula-university-hospital",
+   "name": "Portiuncula University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Portiuncula University Hospital 74 100.0% 16 21.6% 58 78.4%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-regional-hospital-mullingar",
+   "name": "Regional Hospital Mullingar",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Regional Hospital Mullingar 241 100.0% 72 29.9% 169 70.1%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-sligo-university-hospital",
+   "name": "Sligo University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Sligo University Hospital 210 100.0% 200 95.2% 10 4.8%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-st-james-s-hospital",
+   "name": "St James’s Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … St James’s Hospital 266 100.0% 208 78.2% 58 21.8%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-st-luke-s-general-hospital-carlow-kilkenny",
+   "name": "St Luke’s General Hospital, Carlow/Kilkenny",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … St Luke’s General Hospital, Carlow/Kilkenny 192 100.0% 165 85.9% 27 14.1%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-st-vincent-s-university-hospital",
+   "name": "St Vincent’s University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … St Vincent’s University Hospital 501 100.0% 310 61.9% 191 38.1%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-tallaght-university-hospital",
+   "name": "Tallaght University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Tallaght University Hospital 375 100.0% 333 88.8% 42 11.2%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-tipperary-university-hospital",
+   "name": "Tipperary University Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Tipperary University Hospital 123 100.0% 96 78.0% 27 22.0%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-university-hospital-galway",
+   "name": "University Hospital Galway",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … University Hospital Galway 342 100.0% 262 76.6% 80 23.4%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-university-hospital-kerry",
+   "name": "University Hospital Kerry",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … University Hospital Kerry 271 100.0% 113 41.7% 158 58.3%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-university-hospital-limerick",
+   "name": "University Hospital Limerick",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … University Hospital Limerick 465 100.0% 302 64.9% 163 35.1%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-university-hospital-waterford",
+   "name": "University Hospital Waterford",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … University Hospital Waterford 202 100.0% 133 65.8% 69 34.2%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ie-wexford-general-hospital",
+   "name": "Wexford General Hospital",
+   "country": "IE",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Admission to a stroke unit (INAS 2025, by hospital); 'In 2025, all hospitals that provide acute stroke care had a stroke unit.'",
+     "source": "NOCA – Irish National Audit of Stroke National Report 2025, Appendices (Figure 3.1 Admission to a stroke unit, by hospital)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://d7g406zpx7bgk.cloudfront.net/x/7e1271a274/irish-national-audit-of-stroke-national-report-2025_appendices.pdf",
+      "excerpt": "FIGURE 3.1: ADMISSION TO A STROKE UNIT, BY HOSPITAL … Wexford General Hospital 182 100.0% 101 55.5% 81 44.5%",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

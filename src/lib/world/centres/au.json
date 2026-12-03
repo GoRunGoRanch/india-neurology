@@ -1,0 +1,86 @@
+{
+ "country": "AU",
+ "centres": [
+  {
+   "id": "au-wa-sir-charles-gairdner-hospital",
+   "name": "Sir Charles Gairdner Hospital",
+   "country": "AU",
+   "region": "WA",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "NIISwa (headquartered at SCGH): The 24-hour state service for interventional stroke therapy",
+     "source": "Sir Charles Gairdner Hospital (WA Health) – Neurological Intervention & Imaging Service of WA (NIISwa)",
+     "sourceKind": "hospital",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.scgh.health.wa.gov.au/Our-Services/Service-directory/NIISWA",
+      "excerpt": "headquartered at SCGH … These include: Neurointerventional … The 24-hour state service for interventional stroke therapy",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "au-vic-royal-melbourne-hospital",
+   "name": "Royal Melbourne Hospital",
+   "country": "AU",
+   "region": "VIC",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "statewide ECR centre",
+     "source": "Victorian Department of Health and Human Services – Endovascular clot retrieval for acute stroke: Statewide service protocol for Victoria (Feb 2016)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health.vic.gov.au/Api/downloadmedia/%7B87F36FD1-D43E-43B4-98F6-0AEAB7C57BF3%7D",
+      "excerpt": "The Royal Melbourne Hospital is the first statewide ECR centre and is currently operating in this capacity.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "au-vic-monash-medical-centre-clayton",
+   "name": "Monash Medical Centre Clayton",
+   "country": "AU",
+   "region": "VIC",
+   "city": "Clayton",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "statewide ECR centre (second, from mid-2016)",
+     "source": "Victorian Department of Health and Human Services – Endovascular clot retrieval for acute stroke: Statewide service protocol for Victoria (Feb 2016)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health.vic.gov.au/Api/downloadmedia/%7B87F36FD1-D43E-43B4-98F6-0AEAB7C57BF3%7D",
+      "excerpt": "Monash Medical Centre will commence as the second statewide ECR centre in mid-2016.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

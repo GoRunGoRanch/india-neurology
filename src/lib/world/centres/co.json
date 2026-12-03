@@ -1,0 +1,32 @@
+{
+ "country": "CO",
+ "centres": [
+  {
+   "id": "co-bogot-d-c-hospital-el-tunal",
+   "name": "Hospital El Tunal",
+   "country": "CO",
+   "region": "Bogotá D.C.",
+   "city": "Bogotá",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "se habilitó el procedimiento de trombectomía mecánica (servicio de neurointervencionismo)",
+     "source": "Alcaldía de Bogotá / Secretaría Distrital de Salud - 'Hospital El Tunal, el primero de la red pública en ofrecer trombectomía mecánica' (19 abr 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://bogota.gov.co/mi-ciudad/salud/hospital-el-tunal-el-primero-en-ofrecer-trombectomia-mecanica",
+      "excerpt": "La Secretaría de Salud anunció que en el Hospital El Tunal se habilitó el procedimiento de trombectomía mecánica",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

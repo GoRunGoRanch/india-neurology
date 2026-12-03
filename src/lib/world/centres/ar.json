@@ -1,0 +1,1355 @@
+{
+ "country": "AR",
+ "centres": [
+  {
+   "id": "ar-buenos-aires-higa-dr-jos-penna-de-bah-a-blanca",
+   "name": "HIGA Dr. José Penna de Bahía Blanca",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Dr. José Penna de Bahía Blanca",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-julio-de-vedia-de-nueve-de-julio",
+   "name": "HZGA Julio de Vedia de Nueve de Julio",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Julio de Vedia de Nueve de Julio",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-abraham-pi-eyro-de-jun-n",
+   "name": "HIGA Abraham Piñeyro de Junín",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Abraham Piñeyro de Junín",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-san-felipe-de-san-nicol-s",
+   "name": "HIGA San Felipe de San Nicolás",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA San Felipe de San Nicolás",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-san-jos-de-pergamino",
+   "name": "HIGA San José de Pergamino",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA San José de Pergamino",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hlga-nuestra-se-ora-del-carmen-de-carmen-de-are",
+   "name": "HLGA Nuestra Señora del Carmen de Carmen de Areco",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HLGA Nuestra Señora del Carmen de Carmen de Areco",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-eva-per-n-de-san-mart-n",
+   "name": "HIGA Eva Perón de San Martín",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Eva Perón de San Martín",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hg-magdalena-v-de-mart-nez-de-tigre",
+   "name": "HG Magdalena V. de Martínez de Tigre",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HG Magdalena V. de Martínez de Tigre",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-enrique-e-erill-de-escobar",
+   "name": "HZGA Enrique E Erill de Escobar",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Enrique E Erill de Escobar",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-petrona-v-de-cordero-de-san-fernando",
+   "name": "HZGA Petrona V. de Cordero de San Fernando",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Petrona V. de Cordero de San Fernando",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-manuel-belgrano-de-san-mart-n",
+   "name": "HZGA Manuel Belgrano de San Martín",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Manuel Belgrano de San Martín",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-gdor-domingo-mercante-de-jos-c-paz",
+   "name": "HZGA Gdor. Domingo Mercante de José C. Paz",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Gdor. Domingo Mercante de José C. Paz",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-dr-lucio-mel-ndez-de-adrogu",
+   "name": "HZGA Dr Lucio Meléndez de Adrogué",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Dr Lucio Meléndez de Adrogué",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hospital-universitario-interzonal-provincial-de",
+   "name": "Hospital Universitario Interzonal Provincial de Ezeiza",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... Hospital Universitario Interzonal Provincial de Ezeiza",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-dr-arturo-o-ativia-de-almirante-brown",
+   "name": "HZGA Dr. Arturo Oñativia de Almirante Brown",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Dr. Arturo Oñativia de Almirante Brown",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-presidente-per-n-de-avellaneda",
+   "name": "HIGA Presidente Perón de Avellaneda",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Presidente Perón de Avellaneda",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-dr-isidoro-iriarte-de-quilmes",
+   "name": "HZGA Dr. Isidoro Iriarte de Quilmes",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Dr. Isidoro Iriarte de Quilmes",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-samic-el-cruce-de-florencio-varela",
+   "name": "SAMIC El Cruce de Florencio Varela",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... SAMIC El Cruce de Florencio Varela",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-mi-pueblo-de-florencio-varela",
+   "name": "HZGA Mi Pueblo de Florencio Varela",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Mi Pueblo de Florencio Varela",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-narciso-l-pez-de-lan-s",
+   "name": "HZGA Narciso López de Lanús",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Narciso López de Lanús",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-ram-n-carrillo-de-tres-de-febrero",
+   "name": "HIGA Ramón Carrillo de Tres de Febrero",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Ramón Carrillo de Tres de Febrero",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-mariano-y-luciano-de-la-vega-de-moreno",
+   "name": "HZGA Mariano y Luciano de la Vega de Moreno",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Mariano y Luciano de la Vega de Moreno",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-vicente-l-pez-y-planes-de-general-rodr-gue",
+   "name": "HIGA Vicente López y Planes de General Rodríguez",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Vicente López y Planes de General Rodríguez",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-dr-luis-g-emes-de-haedo",
+   "name": "HIGA Dr. Luis Güemes de Haedo",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Dr. Luis Güemes de Haedo",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-dr-carlos-bocalandro-de-tres-de-febrero",
+   "name": "HZGA Dr. Carlos Bocalandro de Tres de Febrero",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Dr. Carlos Bocalandro de Tres de Febrero",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-dr-oscar-alende-de-mar-del-plata",
+   "name": "HIGA Dr Oscar Alende de Mar del Plata",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Unidades de ACV (también listado con Equipos de ACV)",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "Las Unidades de ACV ... Actualmente se encuentran en los hospitales Gral. San Martín de La Plata, Dr. O Alende de Mar del Plata y Alberto Balestrini de La Matanza.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-de-las-flores",
+   "name": "HZGA de Las Flores",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA de Las Flores",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-blas-l-dubarry-de-mercedes",
+   "name": "HZGA Blas L. Dubarry de Mercedes",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Blas L. Dubarry de Mercedes",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzaga-dr-posadas-de-saladillo",
+   "name": "HZAGA Dr. Posadas de Saladillo",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZAGA Dr. Posadas de Saladillo",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-gral-san-mart-n-de-la-plata",
+   "name": "HIGA Gral. San Martín de La Plata",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Unidades de ACV (también listado con Equipos de ACV)",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "Las Unidades de ACV ... Actualmente se encuentran en los hospitales Gral. San Martín de La Plata, Dr. O Alende de Mar del Plata y Alberto Balestrini de La Matanza.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-a-korn-de-melchor-romero",
+   "name": "HIGA A Korn de Melchor Romero",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA A Korn de Melchor Romero",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hospital-zen-n-videla-dorna-de-san-miguel-del-m",
+   "name": "Hospital Zenón Videla Dorna de San Miguel del Monte",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... Hospital Zenón Videla Dorna de San Miguel del Monte",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-prfo-rodolfo-rossi-de-la-plata",
+   "name": "HIGA Prfo Rodolfo Rossi de La Plata",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Prfo Rodolfo Rossi de La Plata",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-dr-horacio-cestino-de-ensenada",
+   "name": "HZGA Dr Horacio Cestino de Ensenada",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Dr Horacio Cestino de Ensenada",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hzga-larrain-de-berisso",
+   "name": "HZGA Larrain de Berisso",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HZGA Larrain de Berisso",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-san-roque-de-gonnet",
+   "name": "HIGA San Roque de Gonnet",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA San Roque de Gonnet",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hieayc-san-juan-de-dios-de-la-plata",
+   "name": "HIEAyC San Juan de Dios de La Plata",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIEAyC San Juan de Dios de La Plata",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-upa-nro-7-de-lezama",
+   "name": "UPA Nro 7 de Lezama",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... UPA Nro 7 de Lezama",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-simplemente-evita-de-la-matanza",
+   "name": "HIGA Simplemente Evita de La Matanza",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Simplemente Evita de La Matanza",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-hospital-a-balestrini-de-la-matanza",
+   "name": "Hospital A Balestrini de La Matanza",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Unidades de ACV (también listado con Equipos de ACV)",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "Las Unidades de ACV ... Actualmente se encuentran en los hospitales Gral. San Martín de La Plata, Dr. O Alende de Mar del Plata y Alberto Balestrini de La Matanza.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-buenos-aires-higa-paroissen-de-la-matanza",
+   "name": "HIGA Paroissen de La Matanza",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Equipos de ACV",
+     "source": "Provincia de Buenos Aires, Ministerio de Salud - 'ACV: la Provincia amplió su red...' (28 oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gba.gob.ar/node/55241",
+      "excerpt": "El sistema de salud bonaerense cuenta también con Equipos de ACV en los siguientes hospitales públicos: ... HIGA Paroissen de La Matanza",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-mendoza-hospital-malarg-e",
+   "name": "Hospital Malargüe",
+   "country": "AR",
+   "region": "Mendoza",
+   "city": "Malargüe",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "hospitales públicos especializados (que realizan tratamiento de accidente cerebrovascular)",
+     "source": "Gobierno de Mendoza - 'A qué hospital puedo ir si creo tener un ACV'",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.mendoza.gov.ar/prensa/a-que-hospital-puedo-ir-si-creo-tener-un-acv/",
+      "excerpt": "Los hospitales públicos especializados son: ... Malargüe (Malargüe)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-mendoza-hospital-enfermeros-argentinos",
+   "name": "Hospital Enfermeros Argentinos",
+   "country": "AR",
+   "region": "Mendoza",
+   "city": "Alvear",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "hospitales públicos especializados (que realizan tratamiento de accidente cerebrovascular)",
+     "source": "Gobierno de Mendoza - 'A qué hospital puedo ir si creo tener un ACV'",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.mendoza.gov.ar/prensa/a-que-hospital-puedo-ir-si-creo-tener-un-acv/",
+      "excerpt": "Los hospitales públicos especializados son: ... Enfermeros Argentinos (Alvear)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-mendoza-hospital-schestakow",
+   "name": "Hospital Schestakow",
+   "country": "AR",
+   "region": "Mendoza",
+   "city": "San Rafael",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "hospitales públicos especializados (que realizan tratamiento de accidente cerebrovascular)",
+     "source": "Gobierno de Mendoza - 'A qué hospital puedo ir si creo tener un ACV'",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.mendoza.gov.ar/prensa/a-que-hospital-puedo-ir-si-creo-tener-un-acv/",
+      "excerpt": "Los hospitales públicos especializados son: ... Schestakow (San Rafael)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-mendoza-hospital-scaravelli",
+   "name": "Hospital Scaravelli",
+   "country": "AR",
+   "region": "Mendoza",
+   "city": "Tunuyán",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "hospitales públicos especializados (que realizan tratamiento de accidente cerebrovascular)",
+     "source": "Gobierno de Mendoza - 'A qué hospital puedo ir si creo tener un ACV'",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.mendoza.gov.ar/prensa/a-que-hospital-puedo-ir-si-creo-tener-un-acv/",
+      "excerpt": "Los hospitales públicos especializados son: ... Scaravelli (Tunuyán)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-mendoza-hospital-perrupato",
+   "name": "Hospital Perrupato",
+   "country": "AR",
+   "region": "Mendoza",
+   "city": "San Martín",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "hospitales públicos especializados (que realizan tratamiento de accidente cerebrovascular)",
+     "source": "Gobierno de Mendoza - 'A qué hospital puedo ir si creo tener un ACV'",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.mendoza.gov.ar/prensa/a-que-hospital-puedo-ir-si-creo-tener-un-acv/",
+      "excerpt": "Los hospitales públicos especializados son: ... Perrupato (San Martín)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-mendoza-hospital-saporiti",
+   "name": "Hospital Saporiti",
+   "country": "AR",
+   "region": "Mendoza",
+   "city": "Rivadavia",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "hospitales públicos especializados (que realizan tratamiento de accidente cerebrovascular)",
+     "source": "Gobierno de Mendoza - 'A qué hospital puedo ir si creo tener un ACV'",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.mendoza.gov.ar/prensa/a-que-hospital-puedo-ir-si-creo-tener-un-acv/",
+      "excerpt": "Los hospitales públicos especializados son: ... Saporiti (Rivadavia)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-mendoza-hospital-central",
+   "name": "Hospital Central",
+   "country": "AR",
+   "region": "Mendoza",
+   "city": "Mendoza, Ciudad",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "hospitales públicos especializados (que realizan tratamiento de accidente cerebrovascular)",
+     "source": "Gobierno de Mendoza - 'A qué hospital puedo ir si creo tener un ACV'",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.mendoza.gov.ar/prensa/a-que-hospital-puedo-ir-si-creo-tener-un-acv/",
+      "excerpt": "Los hospitales públicos especializados son: ... Central (Mendoza, Ciudad)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-mendoza-hospital-lagomaggiore",
+   "name": "Hospital Lagomaggiore",
+   "country": "AR",
+   "region": "Mendoza",
+   "city": "Mendoza, Ciudad",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "hospitales públicos especializados (que realizan tratamiento de accidente cerebrovascular)",
+     "source": "Gobierno de Mendoza - 'A qué hospital puedo ir si creo tener un ACV'",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.mendoza.gov.ar/prensa/a-que-hospital-puedo-ir-si-creo-tener-un-acv/",
+      "excerpt": "Los hospitales públicos especializados son: ... Lagomaggiore (Mendoza, Ciudad)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-hospital-nacional-profesor-alejandro-posadas",
+   "name": "Hospital Nacional Profesor Alejandro Posadas",
+   "country": "AR",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "centro receptor de alta complejidad ... su Unidad de ACV, los servicios de Neurocirugía e Intervencionismo",
+     "source": "Ministerio de Salud de la Nación (Argentina) - 'Salud incorpora al PAMI a la red de atención del ACV' (7 ago 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.argentina.gob.ar/node/509751",
+      "excerpt": "el Hospital Nacional Profesor Alejandro Posadas funcionará como centro receptor de alta complejidad ... y pondrá a disposición su Unidad de ACV, los servicios de Neurocirugía e Intervencionismo",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

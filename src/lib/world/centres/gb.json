@@ -1,0 +1,248 @@
+{
+ "country": "GB",
+ "centres": [
+  {
+   "id": "gb-northern-ireland-royal-victoria-hospital",
+   "name": "Royal Victoria Hospital",
+   "country": "GB",
+   "region": "Northern Ireland",
+   "city": "Belfast",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "regional thrombectomy service … fully operational 24 hours a day, seven days a week",
+     "source": "Department of Health (Northern Ireland) – Health Minister announces 24/7 thrombectomy service (5 Oct 2026)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health-ni.gov.uk/news/health-minister-announces-247-thrombectomy-service",
+      "excerpt": "The service is delivered at the Royal Victoria Hospital Belfast (RVH) through a regional pathway",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gb-northern-ireland-antrim-hospital",
+   "name": "Antrim Hospital",
+   "country": "GB",
+   "region": "Northern Ireland",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "acute stroke units",
+     "source": "Department of Health (Northern Ireland) – Hyperacute stroke care",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health-ni.gov.uk/articles/hyperacute-stroke-care",
+      "excerpt": "There are acute stroke units in eight hospitals across NI: Royal Victoria Hospital, Antrim Hospital, Causeway Hospital, Ulster Hospital, Craigavon Hospital, Daisy Hill Hospital, Altnagelvin…",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gb-northern-ireland-causeway-hospital",
+   "name": "Causeway Hospital",
+   "country": "GB",
+   "region": "Northern Ireland",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "acute stroke units",
+     "source": "Department of Health (Northern Ireland) – Hyperacute stroke care",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health-ni.gov.uk/articles/hyperacute-stroke-care",
+      "excerpt": "There are acute stroke units in eight hospitals across NI: Royal Victoria Hospital, Antrim Hospital, Causeway Hospital, Ulster Hospital, Craigavon Hospital, Daisy Hill Hospital, Altnagelvin…",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gb-northern-ireland-ulster-hospital",
+   "name": "Ulster Hospital",
+   "country": "GB",
+   "region": "Northern Ireland",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "acute stroke units",
+     "source": "Department of Health (Northern Ireland) – Hyperacute stroke care",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health-ni.gov.uk/articles/hyperacute-stroke-care",
+      "excerpt": "There are acute stroke units in eight hospitals across NI: Royal Victoria Hospital, Antrim Hospital, Causeway Hospital, Ulster Hospital, Craigavon Hospital, Daisy Hill Hospital, Altnagelvin…",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gb-northern-ireland-craigavon-hospital",
+   "name": "Craigavon Hospital",
+   "country": "GB",
+   "region": "Northern Ireland",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "acute stroke units",
+     "source": "Department of Health (Northern Ireland) – Hyperacute stroke care",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health-ni.gov.uk/articles/hyperacute-stroke-care",
+      "excerpt": "There are acute stroke units in eight hospitals across NI: Royal Victoria Hospital, Antrim Hospital, Causeway Hospital, Ulster Hospital, Craigavon Hospital, Daisy Hill Hospital, Altnagelvin…",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gb-northern-ireland-altnagelvin-hospital",
+   "name": "Altnagelvin Hospital",
+   "country": "GB",
+   "region": "Northern Ireland",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "acute stroke units",
+     "source": "Department of Health (Northern Ireland) – Hyperacute stroke care",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health-ni.gov.uk/articles/hyperacute-stroke-care",
+      "excerpt": "There are acute stroke units in eight hospitals across NI: Royal Victoria Hospital, Antrim Hospital, Causeway Hospital, Ulster Hospital, Craigavon Hospital, Daisy Hill Hospital, Altnagelvin…",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gb-northern-ireland-south-west-acute-hospital",
+   "name": "South West Acute Hospital",
+   "country": "GB",
+   "region": "Northern Ireland",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "acute stroke units",
+     "source": "Department of Health (Northern Ireland) – Hyperacute stroke care",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health-ni.gov.uk/articles/hyperacute-stroke-care",
+      "excerpt": "There are acute stroke units in eight hospitals across NI: … Altnagelvin Hospital and the South West Acute Hospital.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gb-wales-university-hospital-wales",
+   "name": "University Hospital Wales",
+   "country": "GB",
+   "region": "Wales",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "mechanical thrombectomy service … Monday to Friday access from 8am to 5pm at University Hospital Wales",
+     "source": "NHS Wales Joint Commissioning Committee – Mechanical Thrombectomy Service Expands Access for South Wales Stroke Patients",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://jcc.nhs.wales/latest-news/mechanical-thrombectomy-service-expands-access-for-south-wales-stroke-patients/",
+      "excerpt": "From 1 July 2025, the expanded South Wales Thrombectomy Service now offers: Monday to Friday access from 8am to 5pm at University Hospital Wales",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gb-england-southmead-hospital",
+   "name": "Southmead Hospital",
+   "country": "GB",
+   "region": "England",
+   "city": "Bristol",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "thrombectomy … Southmead Hospital, which operated 7 days a week, 6am to midnight; wraparound support",
+     "source": "NHS Wales Joint Commissioning Committee – Mechanical Thrombectomy Service Expands Access for South Wales Stroke Patients",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://jcc.nhs.wales/latest-news/mechanical-thrombectomy-service-expands-access-for-south-wales-stroke-patients/",
+      "excerpt": "Most other patients were transferred to Southmead Hospital, which operated 7 days a week, 6am to midnight",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

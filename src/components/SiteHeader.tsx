@@ -44,7 +44,7 @@ export function SiteHeader({ t, lang }: { t: Dictionary; lang: Locale }) {
           ))}
         </nav>
         <div className="hidden xl:block">
-          <LanguageToggle lang={lang} label={t.nav.language} countries={{ in: withEnglish(t.world.india, "India"), us: withEnglish(t.world.us, "United States") }} />
+          <LanguageToggle lang={lang} label={t.nav.language} countries={{ in: withEnglish(t.world.india, "India") }} />
         </div>
         {/* Mobile menu: <details> works without JavaScript. */}
         <details className="group relative xl:hidden">
@@ -69,7 +69,7 @@ export function SiteHeader({ t, lang }: { t: Dictionary; lang: Locale }) {
               </Link>
             </nav>
             <div className="mt-3 border-t border-slate-200 pt-3">
-              <LanguageToggle lang={lang} label={t.nav.language} countries={{ in: withEnglish(t.world.india, "India"), us: withEnglish(t.world.us, "United States") }} />
+              <LanguageToggle lang={lang} label={t.nav.language} countries={{ in: withEnglish(t.world.india, "India") }} />
             </div>
           </div>
         </details>

@@ -27,6 +27,18 @@ export const LANGUAGE_NAMES: Record<Locale, { native: string; en: string }> = {
 export const COUNTRY_LANGUAGES = {
   in: ["en", "hi", "mr", "bn", "ta", "te", "kn"],
   us: ["en", "es"],
+  // English- and Spanish-speaking countries with official stroke-centre lists. Co-official and
+  // Indigenous languages (Irish, Welsh, te reo Māori, Catalan, Basque, Galician, Quechua…) are still to add.
+  gb: ["en"],
+  ie: ["en"],
+  au: ["en"],
+  nz: ["en"],
+  es: ["es", "en"],
+  ar: ["es", "en"],
+  uy: ["es", "en"],
+  pe: ["es", "en"],
+  cl: ["es", "en"],
+  co: ["es", "en"],
 } as const satisfies Record<string, readonly Locale[]>;
 export type MappedCountry = keyof typeof COUNTRY_LANGUAGES;
 

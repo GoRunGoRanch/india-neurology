@@ -1,0 +1,1517 @@
+{
+ "country": "CA",
+ "centres": [
+  {
+   "id": "ca-ontario-bluewater-health",
+   "name": "Bluewater Health",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | Bluewater Health | District Stroke Centre | Regional Stroke Network: Southwestern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-chatham-kent-health-alliance",
+   "name": "Chatham-Kent Health Alliance",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | Chatham-Kent Health Alliance | District Stroke Centre | Regional Stroke Network: Southwestern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-windsor-regional-hospital",
+   "name": "Windsor Regional Hospital",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre* (*Enhanced District Stroke Centres)",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | Windsor Regional Hospital | Cardiac, Vascular, District Stroke Centre* | Regional Stroke Network: Southwestern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-brightshores-health-system",
+   "name": "Brightshores Health System",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | Brightshores Health System | District Stroke Centre | Regional Stroke Network: Southwestern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-london-health-sciences-centre",
+   "name": "London Health Sciences Centre",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | London Health Sciences Centre | Cardiac, Vascular, Regional Stroke Centre | Regional Stroke Network: Southwestern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-stratford-general-hospital",
+   "name": "Stratford General Hospital",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | Stratford General Hospital | District Stroke Centre | Regional Stroke Network: Southwestern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-grand-river-hospital",
+   "name": "Grand River Hospital",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | Grand River Hospital | District Stroke Centre | Regional Stroke Network: Central South",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-brantford-community-healthcare-system",
+   "name": "Brantford Community Healthcare System",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | Brantford Community Healthcare System | District Stroke Centre | Regional Stroke Network: Central South",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-hamilton-health-sciences",
+   "name": "Hamilton Health Sciences",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | Hamilton Health Sciences | Cardiac, Vascular, Regional Stroke Centre | Regional Stroke Network: Central South",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-niagara-health-system",
+   "name": "Niagara Health System",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | Niagara Health System | Cardiac, Vascular, District Stroke Centre | Regional Stroke Network: Central South",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-st-thomas-elgin-general-hospital",
+   "name": "St. Thomas Elgin General Hospital",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "West | St. Thomas Elgin General Hospital | District Stroke Centre | Regional Stroke Network: N/A",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-trillium-health-partners",
+   "name": "Trillium Health Partners",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Central | Trillium Health Partners | Cardiac, Vascular, Regional Stroke Centre | Regional Stroke Network: West GTA",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-mackenzie-health",
+   "name": "Mackenzie Health",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Central | Mackenzie Health | Vascular, District Stroke Centre | Regional Stroke Network: Central East",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-muskoka-algonquin-healthcare",
+   "name": "Muskoka Algonquin Healthcare",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Central | Muskoka Algonquin Healthcare | District Stroke Centre | Regional Stroke Network: Central East",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-royal-victoria-regional-health-centre",
+   "name": "Royal Victoria Regional Health Centre",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Regional Stroke Centre* (*Enhanced District Stroke Centres)",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Central | Royal Victoria Regional Health Centre | Cardiac, Vascular, Regional Stroke Centre* | Regional Stroke Network: Central East",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-unity-health-toronto",
+   "name": "Unity Health Toronto",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Toronto | Unity Health Toronto | Cardiac, Vascular, Regional Stroke Centre | Regional Stroke Network: South East Toronto",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-sunnybrook-health-sciences-centre",
+   "name": "Sunnybrook Health Sciences Centre",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Toronto | Sunnybrook Health Sciences Centre | Cardiac, Vascular, Regional Stroke Centre | Regional Stroke Network: North and East GTA",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-university-health-network",
+   "name": "University Health Network",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Toronto | University Health Network | Cardiac, Vascular, Regional Stroke Centre | Regional Stroke Network: Toronto West",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-lakeridge-health",
+   "name": "Lakeridge Health",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "East | Lakeridge Health | District Stroke Centre | Regional Stroke Network: Central East",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-peterborough-regional-health-centre",
+   "name": "Peterborough Regional Health Centre",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "East | Peterborough Regional Health Centre | Cardiac, Vascular, District Stroke Centre | Regional Stroke Network: Central East",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-kingston-health-sciences-centre",
+   "name": "Kingston Health Sciences Centre",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "East | Kingston Health Sciences Centre | Cardiac, Vascular, Regional Stroke Centre | Regional Stroke Network: Southeastern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-quinte-health-care",
+   "name": "Quinte Health Care",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "East | Quinte Health Care | District Stroke Centre | Regional Stroke Network: Southeastern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-cornwall-community-hospital",
+   "name": "Cornwall Community Hospital",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "East | Cornwall Community Hospital | District Stroke Centre | Regional Stroke Network: Champlain",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-pembroke-regional-hospital",
+   "name": "Pembroke Regional Hospital",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "East | Pembroke Regional Hospital | District Stroke Centre | Regional Stroke Network: Champlain",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-the-ottawa-hospital",
+   "name": "The Ottawa Hospital",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "East | The Ottawa Hospital | Vascular, Regional Stroke Centre | Regional Stroke Network: Champlain",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-health-sciences-north",
+   "name": "Health Sciences North",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Northeast | Health Sciences North | Cardiac, Vascular, Regional Stroke Centre | Regional Stroke Network: Northeastern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-north-bay-regional-health-centre",
+   "name": "North Bay Regional Health Centre",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Northeast | North Bay Regional Health Centre | District Stroke Centre | Regional Stroke Network: Northeastern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-sault-area-hospital",
+   "name": "Sault Area Hospital",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Northeast | Sault Area Hospital | District Stroke Centre | Regional Stroke Network: Northeastern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-timmins-and-district-hospital",
+   "name": "Timmins and District Hospital",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "District Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Northeast | Timmins and District Hospital | District Stroke Centre | Regional Stroke Network: Northeastern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-ontario-thunder-bay-regional-health-sciences-centre",
+   "name": "Thunder Bay Regional Health Sciences Centre",
+   "country": "CA",
+   "region": "Ontario",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "comprehensive",
+     "levelRaw": "Regional Stroke Centre",
+     "source": "Ontario Health – Cardiac, Stroke and Vascular Centres",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.ontariohealth.ca/clinical/cardiac-stroke-vascular/centres",
+      "excerpt": "Northwest | Thunder Bay Regional Health Sciences Centre | Cardiac, Vascular, Regional Stroke Centre | Regional Stroke Network: Northwestern Ontario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-vancouver-general-hospital",
+   "name": "Vancouver General Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "EVT providing stroke centre (secondary transfer for EVT treatment)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Note: Consider secondary transfer to Vancouver General Hospital for EVT treatment",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-lions-gate-hospital",
+   "name": "Lions Gate Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "North Vancouver",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Lions Gate Hospital (North Vancouver)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-qathet-general-hospital",
+   "name": "qathet General Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Powell River",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … qathet General Hospital (Powell River)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-sechelt-hospital",
+   "name": "Sechelt Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Sechelt Hospital",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-cariboo-memorial-hospital",
+   "name": "Cariboo Memorial Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Williams Lake",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Cariboo Memorial Hospital (Williams Lake)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-royal-inland-hospital",
+   "name": "Royal Inland Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Kamloops",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Royal Inland Hospital (Kamloops)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-shuswap-lake-general-hospital",
+   "name": "Shuswap Lake General Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Salmon Arm",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Shuswap Lake General Hospital (Salmon Arm)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-vernon-jubilee-hospital",
+   "name": "Vernon Jubilee Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Vernon Jubilee Hospital",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-kelowna-general-hospital",
+   "name": "Kelowna General Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Kelowna General Hospital",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-penticton-regional-hospital",
+   "name": "Penticton Regional Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Penticton Regional Hospital",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-kootenay-lake-hospital",
+   "name": "Kootenay Lake Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Nelson",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Kootenay Lake Hospital (Nelson)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-kootenay-boundary-regional-hospital",
+   "name": "Kootenay Boundary Regional Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Trail",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Kootenay Boundary Regional Hospital (Trail)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-east-kootenay-regional-hospital",
+   "name": "East Kootenay Regional Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Cranbrook",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … East Kootenay Regional Hospital (Cranbrook)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-university-hospital-of-northern-british-col",
+   "name": "University Hospital of Northern British Columbia",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Prince George",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … University Hospital of Northern British Columbia (Prince George)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-gr-baker-memorial-hospital",
+   "name": "GR Baker Memorial Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Quesnel",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … GR Baker Memorial Hospital (Quesnel)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-ksyen-regional-hospital",
+   "name": "Ksyen Regional Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Terrace",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Ksyen Regional Hospital (Terrace)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-prince-rupert-regional-hospital",
+   "name": "Prince Rupert Regional Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Prince Rupert",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Prince Rupert Regional Hospital (Prince Rupert)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-bulkley-valley-district-hospital",
+   "name": "Bulkley Valley District Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Smithers",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Bulkley Valley District Hospital (Smithers)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-fort-st-john-hospital",
+   "name": "Fort St John Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Fort St John",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Fort St John Hospital (Fort St John)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-dawson-creek-and-district-hospital",
+   "name": "Dawson Creek and District Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Dawson Creek",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Dawson Creek and District Hospital (Dawson Creek)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-victoria-general-hospital",
+   "name": "Victoria General Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Victoria General Hospital",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-west-coast-general-hospital",
+   "name": "West Coast General Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": "Port Alberni",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … West Coast General Hospital (Port Alberni)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-nanaimo-regional-general-hospital",
+   "name": "Nanaimo Regional General Hospital",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … Nanaimo Regional General Hospital",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-british-columbia-north-island-hospitals-campbell-river-comox",
+   "name": "North Island Hospitals (Campbell River & Comox Valley)",
+   "country": "CA",
+   "region": "British Columbia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Stroke Centre (destination for suspected hyperacute stroke; thrombolysis- or EVT-providing)",
+     "source": "Stroke Services BC (PHSA) – 2025 Pre-hospital Triage and Transport Guidelines for Adult Stroke in British Columbia",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.phsa.ca/Stroke-Services-Site/Documents/2025%20Provincial%20Stroke%20Triage%20and%20Transport%20Guideline%20-%20FINAL.pdf",
+      "excerpt": "Transport to CLOSEST AND MOST APPROPRIATE Stroke Centre: … North Island Hospitals (Campbell River & Comox Valley)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-alberta-foothills-medical-centre",
+   "name": "Foothills Medical Centre",
+   "country": "CA",
+   "region": "Alberta",
+   "city": "Calgary",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "EVT is only available in Calgary (Foothills Medical Centre) and Edmonton (University of Alberta Hospital)",
+     "source": "Alberta Health Services – Endovascular Reperfusion Alberta (ERA) Project",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.albertahealthservices.ca/scns/page13274.aspx",
+      "excerpt": "In Alberta, EVT is only available in Calgary (Foothills Medical Centre) and Edmonton (University of Alberta Hospital).",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca-alberta-university-of-alberta-hospital",
+   "name": "University of Alberta Hospital",
+   "country": "CA",
+   "region": "Alberta",
+   "city": "Edmonton",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "EVT is only available in Calgary (Foothills Medical Centre) and Edmonton (University of Alberta Hospital)",
+     "source": "Alberta Health Services – Endovascular Reperfusion Alberta (ERA) Project",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.albertahealthservices.ca/scns/page13274.aspx",
+      "excerpt": "In Alberta, EVT is only available in Calgary (Foothills Medical Centre) and Edmonton (University of Alberta Hospital).",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

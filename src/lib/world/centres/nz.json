@@ -1,0 +1,86 @@
+{
+ "country": "NZ",
+ "centres": [
+  {
+   "id": "nz-auckland-city-hospital",
+   "name": "Auckland City Hospital",
+   "country": "NZ",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "24/7 SCR (stroke clot retrieval) services within three initial sites",
+     "source": "Ministry of Health NZ – Stroke Clot Retrieval: A National Service Improvement Programme Action Plan (14 Jan 2020)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health.govt.nz/system/files/2021-01/stroke-clot-retrieval-national-service-improvement-programme-action-plan-14jan2020.pdf",
+      "excerpt": "Auckland DHB (Auckland City Hospital) – the expected referring stroke centres will be from the Northern and Midland Region DHBs",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nz-wellington-regional-hospital",
+   "name": "Wellington Regional Hospital",
+   "country": "NZ",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "24/7 SCR (stroke clot retrieval) services within three initial sites",
+     "source": "Ministry of Health NZ – Stroke Clot Retrieval: A National Service Improvement Programme Action Plan (14 Jan 2020)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health.govt.nz/system/files/2021-01/stroke-clot-retrieval-national-service-improvement-programme-action-plan-14jan2020.pdf",
+      "excerpt": "Capital & Coast DHB (Wellington Regional Hospital) – the expected referring stroke centres will be from Central Region DHBs",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nz-christchurch-hospital",
+   "name": "Christchurch Hospital",
+   "country": "NZ",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "24/7 SCR (stroke clot retrieval) services within three initial sites",
+     "source": "Ministry of Health NZ – Stroke Clot Retrieval: A National Service Improvement Programme Action Plan (14 Jan 2020)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.health.govt.nz/system/files/2021-01/stroke-clot-retrieval-national-service-improvement-programme-action-plan-14jan2020.pdf",
+      "excerpt": "Canterbury DHB (Christchurch Hospital) – the expected referring stroke centres will be from South Island DHBs",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

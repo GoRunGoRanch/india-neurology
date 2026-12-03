@@ -1,0 +1,356 @@
+{
+ "country": "IN",
+ "centres": [
+  {
+   "id": "in-kerala-gh-trivandrum",
+   "name": "GH Trivandrum",
+   "country": "IN",
+   "region": "Kerala",
+   "city": "Trivandrum",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Stroke units in Kerala (SIRAS programme; 'Stroke clinics are functional in 10 District Hospitals'; '130 Thrombolysis were done in these stroke clinics')",
+     "source": "Directorate of Health Services Kerala - Non Communicable Diseases Control Program (Amrutham Aarogyam) note, January 2020 (table 'Stroke units in Kerala', p.15)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://dhs.kerala.gov.in/wp-content/uploads/2021/01/NCD_-English-note-Latest-January-2020.pdf",
+      "excerpt": "Stroke units in Kerala ... Sl No | District | Nameof institution ... 1 | Thiruvananthapuram | GH Trivandrum ... Stroke clinics are functional in 10 District Hospitals",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-kerala-dh-kollam",
+   "name": "DH Kollam",
+   "country": "IN",
+   "region": "Kerala",
+   "city": "Kollam",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Stroke units in Kerala (SIRAS programme; 'Stroke clinics are functional in 10 District Hospitals'; '130 Thrombolysis were done in these stroke clinics')",
+     "source": "Directorate of Health Services Kerala - Non Communicable Diseases Control Program (Amrutham Aarogyam) note, January 2020 (table 'Stroke units in Kerala', p.15)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://dhs.kerala.gov.in/wp-content/uploads/2021/01/NCD_-English-note-Latest-January-2020.pdf",
+      "excerpt": "Stroke units in Kerala ... Sl No | District | Nameof institution ... 2 | Kollam | DH Kollam ... Stroke clinics are functional in 10 District Hospitals",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-kerala-gh-pathanamthitta",
+   "name": "GH Pathanamthitta",
+   "country": "IN",
+   "region": "Kerala",
+   "city": "Pathanamthitta",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Stroke units in Kerala (SIRAS programme; 'Stroke clinics are functional in 10 District Hospitals'; '130 Thrombolysis were done in these stroke clinics')",
+     "source": "Directorate of Health Services Kerala - Non Communicable Diseases Control Program (Amrutham Aarogyam) note, January 2020 (table 'Stroke units in Kerala', p.15)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://dhs.kerala.gov.in/wp-content/uploads/2021/01/NCD_-English-note-Latest-January-2020.pdf",
+      "excerpt": "Stroke units in Kerala ... Sl No | District | Nameof institution ... 3 | Pathanamthitta | GH Pathanamthitta ... Stroke clinics are functional in 10 District Hospitals",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-kerala-gh-kottayam",
+   "name": "GH Kottayam",
+   "country": "IN",
+   "region": "Kerala",
+   "city": "Kottayam",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Stroke units in Kerala (SIRAS programme; 'Stroke clinics are functional in 10 District Hospitals'; '130 Thrombolysis were done in these stroke clinics')",
+     "source": "Directorate of Health Services Kerala - Non Communicable Diseases Control Program (Amrutham Aarogyam) note, January 2020 (table 'Stroke units in Kerala', p.15)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://dhs.kerala.gov.in/wp-content/uploads/2021/01/NCD_-English-note-Latest-January-2020.pdf",
+      "excerpt": "Stroke units in Kerala ... Sl No | District | Nameof institution ... 5 | Kottayam | GH Kottayam ... Stroke clinics are functional in 10 District Hospitals",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-kerala-gh-ernakulam",
+   "name": "GH Ernakulam",
+   "country": "IN",
+   "region": "Kerala",
+   "city": "Ernakulam",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Stroke units in Kerala (SIRAS programme; 'Stroke clinics are functional in 10 District Hospitals'; '130 Thrombolysis were done in these stroke clinics')",
+     "source": "Directorate of Health Services Kerala - Non Communicable Diseases Control Program (Amrutham Aarogyam) note, January 2020 (table 'Stroke units in Kerala', p.15)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://dhs.kerala.gov.in/wp-content/uploads/2021/01/NCD_-English-note-Latest-January-2020.pdf",
+      "excerpt": "Stroke units in Kerala ... Sl No | District | Nameof institution ... 6 | Ernakulam | GH Ernakulam ... Stroke clinics are functional in 10 District Hospitals",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-kerala-gh-thrissur",
+   "name": "GH Thrissur",
+   "country": "IN",
+   "region": "Kerala",
+   "city": "Thrissur",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Stroke units in Kerala (SIRAS programme; 'Stroke clinics are functional in 10 District Hospitals'; '130 Thrombolysis were done in these stroke clinics')",
+     "source": "Directorate of Health Services Kerala - Non Communicable Diseases Control Program (Amrutham Aarogyam) note, January 2020 (table 'Stroke units in Kerala', p.15)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://dhs.kerala.gov.in/wp-content/uploads/2021/01/NCD_-English-note-Latest-January-2020.pdf",
+      "excerpt": "Stroke units in Kerala ... Sl No | District | Nameof institution ... 7 | Thrissur | GH Thrissur ... Stroke clinics are functional in 10 District Hospitals",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-kerala-dh-palakkad",
+   "name": "DH Palakkad",
+   "country": "IN",
+   "region": "Kerala",
+   "city": "Palakkad",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Stroke units in Kerala (SIRAS programme; 'Stroke clinics are functional in 10 District Hospitals'; '130 Thrombolysis were done in these stroke clinics')",
+     "source": "Directorate of Health Services Kerala - Non Communicable Diseases Control Program (Amrutham Aarogyam) note, January 2020 (table 'Stroke units in Kerala', p.15)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://dhs.kerala.gov.in/wp-content/uploads/2021/01/NCD_-English-note-Latest-January-2020.pdf",
+      "excerpt": "Stroke units in Kerala ... Sl No | District | Nameof institution ... 8 | Palakkad | DH Palakkad ... Stroke clinics are functional in 10 District Hospitals",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-kerala-dh-perinthalmanna",
+   "name": "DH Perinthalmanna",
+   "country": "IN",
+   "region": "Kerala",
+   "city": "Perinthalmanna",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Stroke units in Kerala (SIRAS programme; 'Stroke clinics are functional in 10 District Hospitals'; '130 Thrombolysis were done in these stroke clinics')",
+     "source": "Directorate of Health Services Kerala - Non Communicable Diseases Control Program (Amrutham Aarogyam) note, January 2020 (table 'Stroke units in Kerala', p.15)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://dhs.kerala.gov.in/wp-content/uploads/2021/01/NCD_-English-note-Latest-January-2020.pdf",
+      "excerpt": "Stroke units in Kerala ... Sl No | District | Nameof institution ... 9. | Malappuram | DH Perinthalmanna ... Stroke clinics are functional in 10 District Hospitals",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-kerala-gh-kozhikode",
+   "name": "GH Kozhikode",
+   "country": "IN",
+   "region": "Kerala",
+   "city": "Kozhikode",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Stroke units in Kerala (SIRAS programme; 'Stroke clinics are functional in 10 District Hospitals'; '130 Thrombolysis were done in these stroke clinics')",
+     "source": "Directorate of Health Services Kerala - Non Communicable Diseases Control Program (Amrutham Aarogyam) note, January 2020 (table 'Stroke units in Kerala', p.15)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://dhs.kerala.gov.in/wp-content/uploads/2021/01/NCD_-English-note-Latest-January-2020.pdf",
+      "excerpt": "Stroke units in Kerala ... Sl No | District | Nameof institution ... 10 | Kozhikode | GH Kozhikode ... Stroke clinics are functional in 10 District Hospitals",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-himachal-pradesh-igmc-shimla",
+   "name": "IGMC, Shimla",
+   "country": "IN",
+   "region": "Himachal Pradesh",
+   "city": "Shimla",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hub, H.P. Tele-Stroke Project (hubs and spokes report thrombolysis; Tenecteplase made available free of cost)",
+     "source": "NHSRC / Govt of Himachal Pradesh - 'H.P. Tele-Stroke Project: A decentralized approach', 9th National Summit on Good, Replicable Practices 2025",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://nhsrcindia.org/sites/default/files/2025-03/Himachal%20Pradesh_Tele%20stroke%20Project-A%20decentralised%20approach_9th%20National%20summit%202025%20HP.pdf",
+      "excerpt": "TELE-STROKE PROJECT IN HIMACHAL PRADESH • Initiated in 2014 • Hubs at IGMC, Shimla & RPGMC Tanda • 17 spokes having CT scan notified",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-himachal-pradesh-rpgmc-tanda",
+   "name": "RPGMC Tanda",
+   "country": "IN",
+   "region": "Himachal Pradesh",
+   "city": "Tanda",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hub, H.P. Tele-Stroke Project (hubs and spokes report thrombolysis; Tenecteplase made available free of cost)",
+     "source": "NHSRC / Govt of Himachal Pradesh - 'H.P. Tele-Stroke Project: A decentralized approach', 9th National Summit on Good, Replicable Practices 2025",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://nhsrcindia.org/sites/default/files/2025-03/Himachal%20Pradesh_Tele%20stroke%20Project-A%20decentralised%20approach_9th%20National%20summit%202025%20HP.pdf",
+      "excerpt": "TELE-STROKE PROJECT IN HIMACHAL PRADESH • Initiated in 2014 • Hubs at IGMC, Shimla & RPGMC Tanda • 17 spokes having CT scan notified",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-puducherry-jipmer-jawaharlal-institute-of-postgraduate-medic",
+   "name": "JIPMER (Jawaharlal Institute of Postgraduate Medical Education & Research), Department of Neurology",
+   "country": "IN",
+   "region": "Puducherry",
+   "city": "Puducherry",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Comprehensive Stroke Care Programme ... intravenous and intraarterial thrombolysis and mechanical thrombectomy",
+     "source": "JIPMER Puducherry (Institute of National Importance, MoHFW) - Department of Neurology, Services page",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://jipmer.edu.in/department/neurology/services",
+      "excerpt": "Comprehensive Stroke Care Programme This programme provides State-of-the-art acute stroke therapy including intravenous and intraarterial thrombolysis and mechanical thrombectomy",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "in-odisha-all-india-institute-of-medical-sciences-aiims-bhubane",
+   "name": "All India Institute of Medical Sciences (AIIMS) Bhubaneswar, Department of Neurology",
+   "country": "IN",
+   "region": "Odisha",
+   "city": "Bhubaneswar",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "comprehensive stroke care (intravenous and mechanical thrombectomy)",
+     "source": "AIIMS Bhubaneswar (MoHFW) - Annual Report 2024-25, Department of Neurology section",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/01/Annual-Report-24-25-Englishnew-1.pdf",
+      "excerpt": "Specialized and advanced management like comprehensive stroke care (intravenous and mechanical thrombectomy), presurgical evaluation of refractory epilepsy and deep brain stimulation are being carried out in the Department.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2057 @@
+{
+ "country": "ES",
+ "centres": [
+  {
+   "id": "es-comunidad-de-madrid-hospital-cl-nico-san-carlos",
+   "name": "Hospital Clínico San Carlos",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Clínico San Carlos",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-general-universitario-gregorio-",
+   "name": "Hospital General Universitario Gregorio Marañón",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital General Universitario Gregorio Marañón",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-universitario-la-paz",
+   "name": "Hospital Universitario La Paz",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Universitario La Paz",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-universitario-la-princesa",
+   "name": "Hospital Universitario La Princesa",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Universitario La Princesa",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-universitario-ram-n-y-cajal",
+   "name": "Hospital Universitario Ramón y Cajal",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Universitario Ramón y Cajal",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-universitario-12-de-octubre",
+   "name": "Hospital Universitario 12 de Octubre",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Universitario 12 de Octubre",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-universitario-puerta-de-hierro-",
+   "name": "Hospital Universitario Puerta de Hierro Majadahonda",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": "Majadahonda",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Universitario Puerta de Hierro Majadahonda",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-universitario-fundaci-n-alcorc-",
+   "name": "Hospital Universitario Fundación Alcorcón",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": "Alcorcón",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Universitario Fundación Alcorcón",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-universitario-rey-juan-carlos",
+   "name": "Hospital Universitario Rey Juan Carlos",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Universitario Rey Juan Carlos",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-universitario-pr-ncipe-de-astur",
+   "name": "Hospital Universitario Príncipe de Asturias",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Universitario Príncipe de Asturias",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-universitario-de-getafe",
+   "name": "Hospital Universitario de Getafe",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": "Getafe",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Universitario de Getafe",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunidad-de-madrid-hospital-fundaci-n-jim-nez-d-az",
+   "name": "Hospital Fundación Jiménez Díaz",
+   "country": "ES",
+   "region": "Comunidad de Madrid",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospitales con Unidad de Ictus ... operativas 24 horas/día y 7 días/semana",
+     "source": "Comunidad de Madrid - Código Ictus (Hospitales con Unidad de Ictus)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.comunidad.madrid/salud/codigo-ictus",
+      "excerpt": "cualquiera de los 12 hospitales que, en la actualidad, disponen de Unidades de Ictus operativas 24 horas/día y 7 días/semana: ... Hospital Fundación Jiménez Díaz",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-cl-nico-universitario-de-valen",
+   "name": "Hospital Clínico Universitario de Valencia",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Valencia",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Unidad de Ictus; Hospital de referencia de alta complejidad para el diagnóstico y tratamiento del ictus (atención continuada del tratamiento endovascular)",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales son de referencia de alta complejidad para el diagnóstico y tratamiento del ictus? ... Hospital Clínico Universitario de Valencia",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-universitario-y-polit-cnico-la",
+   "name": "Hospital Universitario y Politécnico La Fe",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Valencia",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Unidad de Ictus; Hospital de referencia de alta complejidad para el diagnóstico y tratamiento del ictus (atención continuada del tratamiento endovascular)",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales son de referencia de alta complejidad para el diagnóstico y tratamiento del ictus? ... Hospital Universitario y Politécnico La Fe",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-general-universitario-de-alica",
+   "name": "Hospital General Universitario de Alicante",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Alicante",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Unidad de Ictus; Hospital de referencia de alta complejidad para el diagnóstico y tratamiento del ictus (atención continuada del tratamiento endovascular)",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales son de referencia de alta complejidad para el diagnóstico y tratamiento del ictus? ... Hospital General Universitario de Alicante",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-general-universitario-de-caste",
+   "name": "Hospital General Universitario de Castellón",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Castellón",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospital con Unidad de Ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué hospitales son Unidad de Ictus? ... Hospital General Universitario de Castellón",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-consorcio-hospital-general-universitari",
+   "name": "Consorcio Hospital General Universitario de Valencia",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Valencia",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospital con Unidad de Ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué hospitales son Unidad de Ictus? ... Consorcio Hospital General Universitario de Valencia",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-general-universitario-de-elx",
+   "name": "Hospital General Universitario de Elx",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Elx",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospital con Unidad de Ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué hospitales son Unidad de Ictus? ... Hospital General Universitario de Elx",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-de-vinar-s",
+   "name": "Hospital de Vinaròs",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Vinaròs",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital de Vinaròs",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-universitario-de-la-plana",
+   "name": "Hospital Universitario de La Plana",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital Universitario de La Plana",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-de-sagunto",
+   "name": "Hospital de Sagunto",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Sagunto",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital de Sagunto",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-de-arnau-vilanova",
+   "name": "Hospital de Arnau Vilanova",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital de Arnau Vilanova",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-de-ll-ria",
+   "name": "Hospital de Llíria",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Llíria",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital de Llíria",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-general-de-requena",
+   "name": "Hospital General de Requena",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Requena",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital General de Requena",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-universitario-doctor-peset",
+   "name": "Hospital Universitario Doctor Peset",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital Universitario Doctor Peset",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-universitario-la-ribera",
+   "name": "Hospital Universitario La Ribera",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital Universitario La Ribera",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-de-gand-a-francesc-de-borja",
+   "name": "Hospital de Gandía Francesc de Borja",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Gandía",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital de Gandía Francesc de Borja",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-de-x-tiva-lluis-alcany-s",
+   "name": "Hospital de Xàtiva Lluis Alcanyís",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Xàtiva",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital de Xàtiva Lluis Alcanyís",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-de-d-nia",
+   "name": "Hospital de Dénia",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Dénia",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital de Dénia",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-virgen-de-los-lirios-alcoi",
+   "name": "Hospital Virgen de los Lirios (Alcoi)",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Alcoi",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital Virgen de los Lirios (Alcoi)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-la-vila-joiosa-marina-baixa",
+   "name": "Hospital La Vila Joiosa Marina Baixa",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "La Vila Joiosa",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital La Vila Joiosa Marina Baixa",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-universitario-de-s-joan",
+   "name": "Hospital Universitario de S. Joan",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital Universitario de S. Joan",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-universitario-elda-virgen-de-l",
+   "name": "Hospital Universitario Elda Virgen de la Salud",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Elda",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital Universitario Elda Virgen de la Salud",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-universitario-del-vinalop-elch",
+   "name": "Hospital Universitario del Vinalopó (Elche)",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Elche",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital Universitario del Vinalopó (Elche)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-de-manises",
+   "name": "Hospital de Manises",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Manises",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital de Manises",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-vega-baja-de-orihuela",
+   "name": "Hospital Vega Baja de Orihuela",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Orihuela",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital Vega Baja de Orihuela",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-comunitat-valenciana-hospital-universitario-de-torrevieja",
+   "name": "Hospital Universitario de Torrevieja",
+   "country": "ES",
+   "region": "Comunitat Valenciana",
+   "city": "Torrevieja",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospital con Equipo de ictus",
+     "source": "Generalitat Valenciana - Plan de Atención al Ictus en la Comunitat Valenciana. Actualización 2019-2023",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://biblioesp.gva.es/publicos/tsan/documentos/mig/PAICV1923C.pdf",
+      "excerpt": "¿Qué Hospitales tienen Equipo de ictus? ... Hospital Universitario de Torrevieja",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-arag-n-hospital-universitario-miguel-servet",
+   "name": "Hospital Universitario Miguel Servet",
+   "country": "ES",
+   "region": "Aragón",
+   "city": "Zaragoza",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "UNIDAD DE ICTUS 10 CAMAS (centro de referencia TE); centro de referencia autonómico para neurointervencionismo",
+     "source": "Gobierno de Aragón - Plan de Atención Integral al Ictus en Aragón, actualización 2024 (modificado julio 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://aragon.es/documents/d/guest/plan-ictus-2024-modificado-julio-2024",
+      "excerpt": "El HUMS como centro de referencia autonómico para neurointervencionismo ... atiende a los pacientes derivados al HUMS para trombectomía",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-arag-n-hospital-cl-nico-universitario-lozano-blesa",
+   "name": "Hospital Clínico Universitario Lozano Blesa",
+   "country": "ES",
+   "region": "Aragón",
+   "city": "Zaragoza",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "UNIDAD DE ICTUS",
+     "source": "Gobierno de Aragón - Plan de Atención Integral al Ictus en Aragón, actualización 2024 (modificado julio 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://aragon.es/documents/d/guest/plan-ictus-2024-modificado-julio-2024",
+      "excerpt": "en Zaragoza existen 3 hospitales: H. Universitario Miguel Servet, H. Clínico Universitario Lozano Blesa y H. Royo Villanova; un hospital en Huesca, H. San Jorge y otro en Teruel, H. Obispo Polanco.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-arag-n-hospital-royo-villanova",
+   "name": "Hospital Royo Villanova",
+   "country": "ES",
+   "region": "Aragón",
+   "city": "Zaragoza",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "UNIDAD DE ICTUS",
+     "source": "Gobierno de Aragón - Plan de Atención Integral al Ictus en Aragón, actualización 2024 (modificado julio 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://aragon.es/documents/d/guest/plan-ictus-2024-modificado-julio-2024",
+      "excerpt": "en Zaragoza existen 3 hospitales: H. Universitario Miguel Servet, H. Clínico Universitario Lozano Blesa y H. Royo Villanova; un hospital en Huesca, H. San Jorge y otro en Teruel, H. Obispo Polanco.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-arag-n-hospital-san-jorge",
+   "name": "Hospital San Jorge",
+   "country": "ES",
+   "region": "Aragón",
+   "city": "Huesca",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "UNIDAD DE ICTUS",
+     "source": "Gobierno de Aragón - Plan de Atención Integral al Ictus en Aragón, actualización 2024 (modificado julio 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://aragon.es/documents/d/guest/plan-ictus-2024-modificado-julio-2024",
+      "excerpt": "en Zaragoza existen 3 hospitales: H. Universitario Miguel Servet, H. Clínico Universitario Lozano Blesa y H. Royo Villanova; un hospital en Huesca, H. San Jorge y otro en Teruel, H. Obispo Polanco.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-arag-n-hospital-obispo-polanco",
+   "name": "Hospital Obispo Polanco",
+   "country": "ES",
+   "region": "Aragón",
+   "city": "Teruel",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "UNIDAD DE ICTUS",
+     "source": "Gobierno de Aragón - Plan de Atención Integral al Ictus en Aragón, actualización 2024 (modificado julio 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://aragon.es/documents/d/guest/plan-ictus-2024-modificado-julio-2024",
+      "excerpt": "en Zaragoza existen 3 hospitales: H. Universitario Miguel Servet, H. Clínico Universitario Lozano Blesa y H. Royo Villanova; un hospital en Huesca, H. San Jorge y otro en Teruel, H. Obispo Polanco.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-arag-n-hospital-de-barbastro",
+   "name": "Hospital de Barbastro",
+   "country": "ES",
+   "region": "Aragón",
+   "city": "Barbastro",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "ÁREA DE ICTUS (camas monitorizadas; fibrinolisis iv con valoración por Neurología presencial o por teleictus)",
+     "source": "Gobierno de Aragón - Plan de Atención Integral al Ictus en Aragón, actualización 2024 (modificado julio 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://aragon.es/documents/d/guest/plan-ictus-2024-modificado-julio-2024",
+      "excerpt": "Barbastro: Hospital de Barbastro ÁREA DE ICTUS 4 CAMAS 3 camas monitorizadas",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-arag-n-hospital-de-alca-iz",
+   "name": "Hospital de Alcañiz",
+   "country": "ES",
+   "region": "Aragón",
+   "city": "Alcañiz",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "ÁREA DE ICTUS (camas monitorizadas; fibrinolisis iv con valoración por Neurología presencial o por teleictus)",
+     "source": "Gobierno de Aragón - Plan de Atención Integral al Ictus en Aragón, actualización 2024 (modificado julio 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://aragon.es/documents/d/guest/plan-ictus-2024-modificado-julio-2024",
+      "excerpt": "Alcañiz: Hospital de Alcañiz ÁREA DE ICTUS 2 CAMAS 2 camas",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-arag-n-hospital-ernest-lluch",
+   "name": "Hospital Ernest Lluch",
+   "country": "ES",
+   "region": "Aragón",
+   "city": "Calatayud",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "ÁREA DE ICTUS (camas monitorizadas; fibrinolisis iv con valoración por Neurología presencial o por teleictus)",
+     "source": "Gobierno de Aragón - Plan de Atención Integral al Ictus en Aragón, actualización 2024 (modificado julio 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://aragon.es/documents/d/guest/plan-ictus-2024-modificado-julio-2024",
+      "excerpt": "Calatayud: Hospital Ernest Lluch ÁREA DE ICTUS 2 CAMAS 2 camas",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-complejo-asistencial-universitario-de-burgos",
+   "name": "Complejo Asistencial Universitario de Burgos",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Burgos",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Centro terciario de ictus (CTI): Unidad de Ictus, guardia presencial de neurología, tratamiento endovascular (TEV) ... 24/7/365",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Centros terciarios de ictus (CTI) Son centros con Unidad de Ictus, guardia presencial de neurología, tratamiento endovascular (TEV) ... Complejo Asistencial Universitario de Burgos",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-complejo-asistencial-universitario-de-le-n",
+   "name": "Complejo Asistencial Universitario de León",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "León",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Centro terciario de ictus (CTI): Unidad de Ictus, guardia presencial de neurología, tratamiento endovascular (TEV) ... 24/7/365",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Centros terciarios de ictus (CTI) Son centros con Unidad de Ictus, guardia presencial de neurología, tratamiento endovascular (TEV) ... Complejo Asistencial Universitario de León",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-hospital-cl-nico-universitario-de-valladolid",
+   "name": "Hospital Clínico Universitario de Valladolid",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Valladolid",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Centro terciario de ictus (CTI): Unidad de Ictus, guardia presencial de neurología, tratamiento endovascular (TEV) ... 24/7/365",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Centros terciarios de ictus (CTI) Son centros con Unidad de Ictus, guardia presencial de neurología, tratamiento endovascular (TEV) ... Hospital Clínico Universitario de Valladolid",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-complejo-asistencial-universitario-de-salama",
+   "name": "Complejo Asistencial Universitario de Salamanca",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Salamanca",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Centro terciario de ictus (CTI): Unidad de Ictus, guardia presencial de neurología, tratamiento endovascular (TEV) ... 24/7/365",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Centros terciarios de ictus (CTI) Son centros con Unidad de Ictus, guardia presencial de neurología, tratamiento endovascular (TEV) ... Complejo Asistencial Universitario de Salamanca",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-complejo-asistencial-de-segovia",
+   "name": "Complejo Asistencial de Segovia",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Segovia",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Centro primario de ictus (CPI): Unidad de Ictus (UI), guardia presencial de neurología ... tratamiento trombolítico endovenoso",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Centros primarios de ictus (CPI) Son centros con Unidad de Ictus (UI), guardia presencial de neurología ... Complejo Asistencial de Segovia",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-hospital-universitario-r-o-hortega-de-vallad",
+   "name": "Hospital Universitario Río Hortega de Valladolid",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Valladolid",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "primary",
+     "levelRaw": "Centro primario de ictus (CPI): Unidad de Ictus (UI), guardia presencial de neurología ... tratamiento trombolítico endovenoso",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Centros primarios de ictus (CPI) Son centros con Unidad de Ictus (UI), guardia presencial de neurología ... Hospital Universitario Río Hortega de Valladolid",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-complejo-asistencial-de-soria",
+   "name": "Complejo Asistencial de Soria",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Soria",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "Hospital con Equipo de Ictus (HEI): capacidad para iniciar el tratamiento trombolítico endovenoso (HEI plus: guardia localizada de Neurología y Área de Ictus)",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Hospitales con Equipo de Ictus (HEI) ... capacidad para iniciar el tratamiento trombolítico endovenoso. ... Complejo Asistencial de Soria",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-complejo-asistencial-de-vila",
+   "name": "Complejo Asistencial de Ávila",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Ávila",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "Hospital con Equipo de Ictus (HEI): capacidad para iniciar el tratamiento trombolítico endovenoso",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Hospitales con Equipo de Ictus (HEI) ... capacidad para iniciar el tratamiento trombolítico endovenoso. ... Complejo Asistencial de Ávila",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-complejo-asistencial-de-zamora",
+   "name": "Complejo Asistencial de Zamora",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Zamora",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "Hospital con Equipo de Ictus (HEI): capacidad para iniciar el tratamiento trombolítico endovenoso",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Hospitales con Equipo de Ictus (HEI) ... capacidad para iniciar el tratamiento trombolítico endovenoso. ... Complejo Asistencial de Zamora",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-complejo-asistencial-universitario-de-palenc",
+   "name": "Complejo Asistencial Universitario de Palencia",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Palencia",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "Hospital con Equipo de Ictus (HEI): capacidad para iniciar el tratamiento trombolítico endovenoso",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Hospitales con Equipo de Ictus (HEI) ... capacidad para iniciar el tratamiento trombolítico endovenoso. ... Complejo Asistencial Universitario de Palencia",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-hospital-del-bierzo",
+   "name": "Hospital del Bierzo",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Ponferrada",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "Hospital con Equipo de Ictus (HEI): capacidad para iniciar el tratamiento trombolítico endovenoso",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Hospitales con Equipo de Ictus (HEI) ... capacidad para iniciar el tratamiento trombolítico endovenoso. ... Hospital del Bierzo",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-y-le-n-hospital-santos-reyes",
+   "name": "Hospital Santos Reyes",
+   "country": "ES",
+   "region": "Castilla y León",
+   "city": "Aranda de Duero",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "Hospital con Equipo de Ictus (HEI): capacidad para iniciar el tratamiento trombolítico endovenoso",
+     "source": "Junta de Castilla y León / Sacyl - Código Ictus de Castilla y León. Atención al ictus en fase hiperaguda",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.saludcastillayleon.es/profesionales/en/codigo-ictus.files/2393087-CODIGO%20ICTUS%20DE%20CASTILLA%20Y%20LEON.%20ATENCION%20AL%20ICTUS%20EN%20FASE%20HIPERAGUDA.pdf",
+      "excerpt": "Hospitales con Equipo de Ictus (HEI) ... capacidad para iniciar el tratamiento trombolítico endovenoso. ... Hospital Santos Reyes",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-pa-s-vasco-hospital-universitario-araba-en-la-sede-de-santia",
+   "name": "Hospital Universitario Araba en la sede de Santiago",
+   "country": "ES",
+   "region": "País Vasco",
+   "city": "Vitoria-Gasteiz",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Hospital con Unidad de Ictus y capacidad para realizar procedimientos de revascularización percutánea o trombectomía ... 24 horas/día, 7 días/semana (Hospitales de tercer nivel)",
+     "source": "Gobierno Vasco / Osakidetza - Plan de Atención a Pacientes con Ictus en Euskadi (1a ed. febrero 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.euskadi.eus/web01-a2aznscp/es/k75aWebPublicacionesWar/k75aObtenerPublicacionDigitalServlet?R01HNoPortal=true&N_LIBR=053092&N_EDIC=0001&C_IDIOM=es&FORMATO=.pdf",
+      "excerpt": "4 hospitales con Unidad de Ictus y capacidad para realizar procedimientos de revascularización percutánea o trombectomía ... Álava: Hospital Universitario Araba en la sede de Santiago",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-pa-s-vasco-hospital-universitario-de-basurto",
+   "name": "Hospital Universitario de Basurto",
+   "country": "ES",
+   "region": "País Vasco",
+   "city": "Bilbao",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Hospital con Unidad de Ictus y capacidad para realizar procedimientos de revascularización percutánea o trombectomía ... 24 horas/día, 7 días/semana (Hospitales de tercer nivel)",
+     "source": "Gobierno Vasco / Osakidetza - Plan de Atención a Pacientes con Ictus en Euskadi (1a ed. febrero 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.euskadi.eus/web01-a2aznscp/es/k75aWebPublicacionesWar/k75aObtenerPublicacionDigitalServlet?R01HNoPortal=true&N_LIBR=053092&N_EDIC=0001&C_IDIOM=es&FORMATO=.pdf",
+      "excerpt": "4 hospitales con Unidad de Ictus y capacidad para realizar procedimientos de revascularización percutánea o trombectomía ... Bizkaia: Hospital Universitario de Basurto",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-pa-s-vasco-hospital-universitario-de-cruces",
+   "name": "Hospital Universitario de Cruces",
+   "country": "ES",
+   "region": "País Vasco",
+   "city": "Barakaldo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Hospital con Unidad de Ictus y capacidad para realizar procedimientos de revascularización percutánea o trombectomía ... 24 horas/día, 7 días/semana (Hospitales de tercer nivel)",
+     "source": "Gobierno Vasco / Osakidetza - Plan de Atención a Pacientes con Ictus en Euskadi (1a ed. febrero 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.euskadi.eus/web01-a2aznscp/es/k75aWebPublicacionesWar/k75aObtenerPublicacionDigitalServlet?R01HNoPortal=true&N_LIBR=053092&N_EDIC=0001&C_IDIOM=es&FORMATO=.pdf",
+      "excerpt": "4 hospitales con Unidad de Ictus y capacidad para realizar procedimientos de revascularización percutánea o trombectomía ... Bizkaia: Hospital Universitario de Cruces",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-pa-s-vasco-hospital-universitario-de-donostia",
+   "name": "Hospital Universitario de Donostia",
+   "country": "ES",
+   "region": "País Vasco",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Hospital con Unidad de Ictus y capacidad para realizar procedimientos de revascularización percutánea o trombectomía ... 24 horas/día, 7 días/semana (Hospitales de tercer nivel)",
+     "source": "Gobierno Vasco / Osakidetza - Plan de Atención a Pacientes con Ictus en Euskadi (1a ed. febrero 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.euskadi.eus/web01-a2aznscp/es/k75aWebPublicacionesWar/k75aObtenerPublicacionDigitalServlet?R01HNoPortal=true&N_LIBR=053092&N_EDIC=0001&C_IDIOM=es&FORMATO=.pdf",
+      "excerpt": "4 hospitales con Unidad de Ictus y capacidad para realizar procedimientos de revascularización percutánea o trombectomía ... Gipuzkoa: Hospital Universitario de Donostia",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-pa-s-vasco-hospital-de-galdakao-usansolo",
+   "name": "Hospital de Galdakao-Usansolo",
+   "country": "ES",
+   "region": "País Vasco",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Hospital con Unidad de Ictus y capacidad de administrar rtPA en horario continuado de 24 horas/día, 7 días/semana",
+     "source": "Gobierno Vasco / Osakidetza - Plan de Atención a Pacientes con Ictus en Euskadi (1a ed. febrero 2024)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.euskadi.eus/web01-a2aznscp/es/k75aWebPublicacionesWar/k75aObtenerPublicacionDigitalServlet?R01HNoPortal=true&N_LIBR=053092&N_EDIC=0001&C_IDIOM=es&FORMATO=.pdf",
+      "excerpt": "1 hospital con Unidad de Ictus y capacidad de administrar rtPA en horario continuado de 24 horas/día, 7 días/semana. ... Bizkaia: Hospital de Galdakao-Usansolo.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-la-mancha-complejo-hospitalario-de-albacete",
+   "name": "Complejo Hospitalario de Albacete",
+   "country": "ES",
+   "region": "Castilla-La Mancha",
+   "city": "Albacete",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Hospitales con Unidad de Ictus y Referencia para tratamiento endovascular",
+     "source": "SESCAM Castilla-La Mancha - Código Ictus CLM 2015 (documento final 10/06/2015)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/documentos/pdf/20150626/codigo_ictus_clm_2015_docfinal_100615.pdf",
+      "excerpt": "Hospitales con Unidad de Ictus y Referencia para tratamiento endovascular: • Complejo Hospitalario de Albacete",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-la-mancha-complejo-hospitalario-de-toledo",
+   "name": "Complejo Hospitalario de Toledo",
+   "country": "ES",
+   "region": "Castilla-La Mancha",
+   "city": "Toledo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "Hospitales con Unidad de Ictus y Referencia para tratamiento endovascular",
+     "source": "SESCAM Castilla-La Mancha - Código Ictus CLM 2015 (documento final 10/06/2015)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/documentos/pdf/20150626/codigo_ictus_clm_2015_docfinal_100615.pdf",
+      "excerpt": "Hospitales con Unidad de Ictus y Referencia para tratamiento endovascular: • Complejo Hospitalario de Toledo",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-la-mancha-hospital-general-mancha-centro",
+   "name": "Hospital General Mancha – Centro",
+   "country": "ES",
+   "region": "Castilla-La Mancha",
+   "city": "Alcázar de San Juan",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospitales con Equipos de Ictus o Unidad de Ictus básica",
+     "source": "SESCAM Castilla-La Mancha - Código Ictus CLM 2015 (documento final 10/06/2015)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/documentos/pdf/20150626/codigo_ictus_clm_2015_docfinal_100615.pdf",
+      "excerpt": "Hospitales con Equipos de Ictus o Unidad de Ictus básica: ... Hospital General Mancha – Centro, en Alcázar de San Juan",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-la-mancha-hospital-general-y-universitario-de-ciuda",
+   "name": "Hospital General y Universitario de Ciudad Real",
+   "country": "ES",
+   "region": "Castilla-La Mancha",
+   "city": "Ciudad Real",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospitales con Equipos de Ictus o Unidad de Ictus básica",
+     "source": "SESCAM Castilla-La Mancha - Código Ictus CLM 2015 (documento final 10/06/2015)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/documentos/pdf/20150626/codigo_ictus_clm_2015_docfinal_100615.pdf",
+      "excerpt": "Hospitales con Equipos de Ictus o Unidad de Ictus básica: ... Hospital General y Universitario de Ciudad Real",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-la-mancha-hospital-virgen-de-la-luz",
+   "name": "Hospital Virgen de la Luz",
+   "country": "ES",
+   "region": "Castilla-La Mancha",
+   "city": "Cuenca",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospitales con Equipos de Ictus o Unidad de Ictus básica",
+     "source": "SESCAM Castilla-La Mancha - Código Ictus CLM 2015 (documento final 10/06/2015)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/documentos/pdf/20150626/codigo_ictus_clm_2015_docfinal_100615.pdf",
+      "excerpt": "Hospitales con Equipos de Ictus o Unidad de Ictus básica: ... Hospital Virgen de la Luz, en Cuenca",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-la-mancha-hospital-general-y-universitario-de-guada",
+   "name": "Hospital General y Universitario de Guadalajara",
+   "country": "ES",
+   "region": "Castilla-La Mancha",
+   "city": "Guadalajara",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospitales con Equipos de Ictus o Unidad de Ictus básica",
+     "source": "SESCAM Castilla-La Mancha - Código Ictus CLM 2015 (documento final 10/06/2015)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/documentos/pdf/20150626/codigo_ictus_clm_2015_docfinal_100615.pdf",
+      "excerpt": "Hospitales con Equipos de Ictus o Unidad de Ictus básica: ... Hospital General y Universitario de Guadalajara",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-castilla-la-mancha-hospital-nuestra-se-ora-del-prado",
+   "name": "Hospital Nuestra Señora del Prado",
+   "country": "ES",
+   "region": "Castilla-La Mancha",
+   "city": "Talavera de la Reina",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "Hospitales con Equipos de Ictus o Unidad de Ictus básica (en periodo administrativo)",
+     "source": "SESCAM Castilla-La Mancha - Código Ictus CLM 2015 (documento final 10/06/2015)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://sanidad.castillalamancha.es/sites/sescam.castillalamancha.es/files/documentos/pdf/20150626/codigo_ictus_clm_2015_docfinal_100615.pdf",
+      "excerpt": "Hospitales con Equipos de Ictus o Unidad de Ictus básica: ... Hospital Nuestra Señora del Prado, en Talavera de la Reina (en periodo administrativo)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-regi-n-de-murcia-hospital-virgen-de-la-arrixaca",
+   "name": "Hospital Virgen de la Arrixaca",
+   "country": "ES",
+   "region": "Región de Murcia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "unidad de ictus; único centro del Servicio Murciano de Salud (SMS) que realiza tratamiento intervencionista de los accidentes cerebrovasculares isquémicos",
+     "source": "Región de Murcia, Consejería de Salud (murciasalud) - 'El Teleictus ya está implantado en cuatro hospitales' (29 oct 2025)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.murciasalud.es/-/20251029_teleictus",
+      "excerpt": "La Arrixaca es actualmente el único centro del Servicio Murciano de Salud (SMS) que realiza tratamiento intervencionista de los accidentes cerebrovasculares isquémicos",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-regi-n-de-murcia-hospital-santa-luc-a",
+   "name": "Hospital Santa Lucía",
+   "country": "ES",
+   "region": "Región de Murcia",
+   "city": "Cartagena",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "unidad de ictus",
+     "source": "Región de Murcia, Consejería de Salud (murciasalud) - 'El Teleictus ya está implantado en cuatro hospitales' (29 oct 2025)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.murciasalud.es/-/20251029_teleictus",
+      "excerpt": "La Región de Murcia cuenta con dos unidades de ictus, ubicadas en los hospitales Virgen de la Arrixaca y Santa Lucía de Cartagena.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-galicia-complejo-hospitalario-de-santiago-de-compostela",
+   "name": "Complejo Hospitalario de Santiago de Compostela",
+   "country": "ES",
+   "region": "Galicia",
+   "city": "Santiago de Compostela",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Unidades de Ictus",
+     "source": "Xunta de Galicia - nota de prensa: 'El Sergas registró más de 2.000 activaciones de ictus durante el presente año' (2021)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.xunta.gal/es/hemeroteca/-/nova/134998/sergas-registro-mas-2-000-activaciones-ictus-durante-presente-ano",
+      "excerpt": "La red asistencial gallega cuenta con tres Unidades de Ictus emplazadas en el Complejos Hospitalarios de Santiago de Compostela, A Coruña y en el Hospital Álvaro Cunqueiro.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-galicia-complejo-hospitalario-de-a-coru-a",
+   "name": "Complejo Hospitalario de A Coruña",
+   "country": "ES",
+   "region": "Galicia",
+   "city": "A Coruña",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Unidades de Ictus",
+     "source": "Xunta de Galicia - nota de prensa: 'El Sergas registró más de 2.000 activaciones de ictus durante el presente año' (2021)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.xunta.gal/es/hemeroteca/-/nova/134998/sergas-registro-mas-2-000-activaciones-ictus-durante-presente-ano",
+      "excerpt": "La red asistencial gallega cuenta con tres Unidades de Ictus emplazadas en el Complejos Hospitalarios de Santiago de Compostela, A Coruña y en el Hospital Álvaro Cunqueiro.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-galicia-hospital-lvaro-cunqueiro",
+   "name": "Hospital Álvaro Cunqueiro",
+   "country": "ES",
+   "region": "Galicia",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Unidades de Ictus",
+     "source": "Xunta de Galicia - nota de prensa: 'El Sergas registró más de 2.000 activaciones de ictus durante el presente año' (2021)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.xunta.gal/es/hemeroteca/-/nova/134998/sergas-registro-mas-2-000-activaciones-ictus-durante-presente-ano",
+      "excerpt": "La red asistencial gallega cuenta con tres Unidades de Ictus emplazadas en el Complejos Hospitalarios de Santiago de Compostela, A Coruña y en el Hospital Álvaro Cunqueiro.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-la-rioja-hospital-san-pedro",
+   "name": "Hospital San Pedro",
+   "country": "ES",
+   "region": "La Rioja",
+   "city": "Logroño",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "unidad de ictus (fibrinólisis sistémica endovenosa en el propio hospital; terapia endovascular por traslado)",
+     "source": "Rioja Salud - Protocolo Código Ictus La Rioja (junio 2021)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://escuelapacientes.riojasalud.es/files/ictus/informacion-profesionales/Protocolo_Codigo_Ictus_La_Rioja_junio_2021.pdf",
+      "excerpt": "en el año 2014 se creó la unidad de ictus del Hospital San Pedro de La Rioja",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-navarra-complejo-hospitalario-de-navarra",
+   "name": "Complejo Hospitalario de Navarra",
+   "country": "ES",
+   "region": "Navarra",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "centro de referencia para terapia endovascular (para pacientes de La Rioja, 1ª opción)",
+     "source": "Rioja Salud - Protocolo Código Ictus La Rioja (junio 2021)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://escuelapacientes.riojasalud.es/files/ictus/informacion-profesionales/Protocolo_Codigo_Ictus_La_Rioja_junio_2021.pdf",
+      "excerpt": "la terapia endovascular que precisa de traslado del paciente a un centro de referencia (Complejo Hospitalario de Navarra u Hospital Universitario de Álava)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

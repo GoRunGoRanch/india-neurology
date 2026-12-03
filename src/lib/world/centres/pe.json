@@ -1,0 +1,86 @@
+{
+ "country": "PE",
+ "centres": [
+  {
+   "id": "pe-arequipa-hospital-nacional-carlos-alberto-segu-n-escobedo",
+   "name": "Hospital Nacional Carlos Alberto Seguín Escobedo",
+   "country": "PE",
+   "region": "Arequipa",
+   "city": "Arequipa",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Unidad de Enfermedad Cerebro Vascular (Stroke) ... acreditación internacional (World Stroke Organization y SIECV)",
+     "source": "EsSalud (Perú) - 'Hospital Carlos Seguín de EsSalud Arequipa recibe acreditación Internacional para tratamiento de ACV' (14 dic 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gob.pe/institucion/essalud/noticias/881851-hospital-carlos-seguin-de-essalud-arequipa-recibe-acreditacion-internacional-para-tratamiento-de-acv",
+      "excerpt": "La Unidad de Enfermedad Cerebro Vascular (Stroke) del Servicio de Neurología del Hospital Nacional Carlos Alberto Seguín Escobedo de EsSalud Arequipa logró su acreditación internacional.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pe-lima-instituto-nacional-de-enfermedades-neurol-gicas",
+   "name": "Instituto Nacional de Enfermedades Neurológicas",
+   "country": "PE",
+   "region": "Lima",
+   "city": "Lima",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "acreditación internacional para tratamiento de ACV (nivel no indicado)",
+     "source": "EsSalud (Perú) - 'Hospital Carlos Seguín de EsSalud Arequipa recibe acreditación Internacional para tratamiento de ACV' (14 dic 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gob.pe/institucion/essalud/noticias/881851-hospital-carlos-seguin-de-essalud-arequipa-recibe-acreditacion-internacional-para-tratamiento-de-acv",
+      "excerpt": "Esta calificación solo la ostenta el Instituto Nacional de Enfermedades Neurológicas y el hospital Edgardo Rebagliati Martins de EsSalud, ambos ubicados en Lima.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pe-lima-hospital-edgardo-rebagliati-martins",
+   "name": "Hospital Edgardo Rebagliati Martins",
+   "country": "PE",
+   "region": "Lima",
+   "city": "Lima",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "other",
+     "levelRaw": "acreditación internacional para tratamiento de ACV (nivel no indicado)",
+     "source": "EsSalud (Perú) - 'Hospital Carlos Seguín de EsSalud Arequipa recibe acreditación Internacional para tratamiento de ACV' (14 dic 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gob.pe/institucion/essalud/noticias/881851-hospital-carlos-seguin-de-essalud-arequipa-recibe-acreditacion-internacional-para-tratamiento-de-acv",
+      "excerpt": "Esta calificación solo la ostenta el Instituto Nacional de Enfermedades Neurológicas y el hospital Edgardo Rebagliati Martins de EsSalud, ambos ubicados en Lima.",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

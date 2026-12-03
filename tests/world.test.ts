@@ -54,6 +54,8 @@ it("maps visitor countries to a map", () => {
   expect(countryFromHeader("IN")).toBe("in");
   expect(countryFromHeader("us")).toBe("us");
   expect(countryFromHeader("PR")).toBe("us");
-  expect(countryFromHeader("GB")).toBe("other");
+  expect(countryFromHeader("GB")).toBe("gb");
+  expect(countryFromHeader("CA")).toBe("other");
+  expect(countryFromHeader("FR")).toBe("other");
   expect(countryFromHeader(null)).toBeNull();
 });

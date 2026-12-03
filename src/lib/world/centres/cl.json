@@ -1,0 +1,32 @@
+{
+ "country": "CL",
+ "centres": [
+  {
+   "id": "cl-regi-n-metropolitana-complejo-asistencial-dr-s-tero-del-r-o",
+   "name": "Complejo Asistencial Dr. Sótero del Río",
+   "country": "CL",
+   "region": "Región Metropolitana",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "stroke_unit",
+     "levelRaw": "Unidad de Tratamiento de Accidente Cerebro Vascular (UTAC)",
+     "source": "Ministerio de Salud de Chile - 'Complejo Asistencial Dr. Sótero del Río inaugura Unidad de Tratamiento de Accidente Cerebro Vascular' (21 mar 2018)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.minsal.cl/complejo-asistencial-dr-sotero-del-rio-inaugura-unidad-de-tratamiento-de-accidente-cerebro-vascular/",
+      "excerpt": "Complejo Asistencial Dr. Sótero del Río inaugura Unidad de Tratamiento de Accidente Cerebro Vascular",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}

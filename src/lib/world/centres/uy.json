@@ -1,0 +1,977 @@
+{
+ "country": "UY",
+ "centres": [
+  {
+   "id": "uy-asociaci-n-espa-ola-cardiocentro",
+   "name": "ASOCIACIÓN ESPAÑOLA (CARDIOCENTRO)",
+   "country": "UY",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "centros de trombectomía (respuesta 13, MSP 2023)",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 13: Los centros de trombectomía son los siguientes: ... ASOCIACIÓN ESPAÑOLA (CARDIOCENTRO)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-mucam-centro-endovascular-neurol-gico",
+   "name": "MUCAM (CENTRO ENDOVASCULAR NEUROLÓGICO)",
+   "country": "UY",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "centros de trombectomía (respuesta 13, MSP 2023)",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 13: Los centros de trombectomía son los siguientes: ... MUCAM (CENTRO ENDOVASCULAR NEUROLÓGICO)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-c-rculo-cat-lico",
+   "name": "CÍRCULO CATÓLICO",
+   "country": "UY",
+   "region": null,
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "centros de trombectomía (respuesta 13, MSP 2023)",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 13: Los centros de trombectomía son los siguientes: ... CÍRCULO CATÓLICO",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-montevideo-sanatorio-americano-montevideo",
+   "name": "SANATORIO AMERICANO (MONTEVIDEO)",
+   "country": "UY",
+   "region": "Montevideo",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "centros de trombectomía (respuesta 13, MSP 2023); también listado como centro de ACV con condiciones para administrar fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 13: Los centros de trombectomía son los siguientes: ... SANATORIO AMERICANO (MONTEVIDEO)",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-montevideo-hospital-de-cl-nicas",
+   "name": "HOSPITAL DE CLÍNICAS",
+   "country": "UY",
+   "region": "Montevideo",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "centros de trombectomía (respuesta 13, MSP 2023); 'Hospital de Clínicas. Unidad de ACV' en la lista de centros de ACV",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 13: Los centros de trombectomía son los siguientes: ... HOSPITAL DE CLÍNICAS",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-salto-s-m-q-salto",
+   "name": "S.M.Q. SALTO",
+   "country": "UY",
+   "region": "Salto",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "centros de trombectomía (respuesta 13, MSP 2023); 'SMQS' listado como centro de ACV en Salto",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 13: Los centros de trombectomía son los siguientes: ... S.M.Q. SALTO",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-tacuaremb-hospital-regional-de-tacuaremb",
+   "name": "HOSPITAL REGIONAL DE TACUAREMBÓ",
+   "country": "UY",
+   "region": "Tacuarembó",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "thrombectomy_capable",
+     "levelRaw": "centros de trombectomía (respuesta 13, MSP 2023); 'Hospital de Tacuarembó, ASSE' listado como centro de ACV",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 13: Los centros de trombectomía son los siguientes: ... HOSPITAL REGIONAL DE TACUAREMBÓ",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-artigas-hospital-de-artigas",
+   "name": "Hospital de Artigas",
+   "country": "UY",
+   "region": "Artigas",
+   "city": "Artigas",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Artigas: Hospital de Artigas",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-artigas-gremeda",
+   "name": "GREMEDA",
+   "country": "UY",
+   "region": "Artigas",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Artigas: GREMEDA",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-canelones-comeca-canelones",
+   "name": "COMECA Canelones",
+   "country": "UY",
+   "region": "Canelones",
+   "city": "Canelones",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Canelones: COMECA Canelones",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-canelones-caa-me-pando",
+   "name": "CAA.ME.PANDO",
+   "country": "UY",
+   "region": "Canelones",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Canelones: CAA.ME.PANDO",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-cerro-largo-camcel-melo",
+   "name": "CAMCEL Melo",
+   "country": "UY",
+   "region": "Cerro Largo",
+   "city": "Melo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Cerro Largo: CAMCEL Melo",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-colonia-camec-rosario",
+   "name": "CAMEC Rosario",
+   "country": "UY",
+   "region": "Colonia",
+   "city": "Rosario",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Colonia: CAMEC Rosario",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-colonia-camoc",
+   "name": "CAMOC",
+   "country": "UY",
+   "region": "Colonia",
+   "city": "Carmelo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Colonia: CAMOC",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-durazno-camedur-durazno",
+   "name": "CAMEDUR Durazno",
+   "country": "UY",
+   "region": "Durazno",
+   "city": "Durazno",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Durazno: CAMEDUR Durazno",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-flores-hospital-de-flores",
+   "name": "Hospital de Flores",
+   "country": "UY",
+   "region": "Flores",
+   "city": "Trinidad",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Flores: Hospital de Flores",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-flores-comeflo",
+   "name": "comeflo",
+   "country": "UY",
+   "region": "Flores",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Flores: comeflo",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-florida-comef",
+   "name": "COMEF",
+   "country": "UY",
+   "region": "Florida",
+   "city": "Florida",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Florida: COMEF",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-lavalleja-hospital-de-lavalleja",
+   "name": "Hospital de Lavalleja",
+   "country": "UY",
+   "region": "Lavalleja",
+   "city": "Minas",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Lavalleja: Hospital de Lavalleja",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-lavalleja-camdel",
+   "name": "CAMDEL",
+   "country": "UY",
+   "region": "Lavalleja",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Lavalleja: CAMDEL",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-maldonado-la-asistencial",
+   "name": "LA ASISTENCIAL",
+   "country": "UY",
+   "region": "Maldonado",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Maldonado: LA ASISTENCIAL",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-maldonado-sanatorio-mautone",
+   "name": "Sanatorio Mautone",
+   "country": "UY",
+   "region": "Maldonado",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Maldonado: Sanatorio Mautone",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-maldonado-hospital-de-maldonado",
+   "name": "Hospital de Maldonado",
+   "country": "UY",
+   "region": "Maldonado",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Maldonado: Hospital de Maldonado",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-paysand-comepa",
+   "name": "COMEPA",
+   "country": "UY",
+   "region": "Paysandú",
+   "city": "Paysandú",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Paysandú: COMEPA",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-r-o-negro-hospital-de-r-o-negro",
+   "name": "Hospital de Río Negro",
+   "country": "UY",
+   "region": "Río Negro",
+   "city": "Fray Bentos",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Río Negro: Hospital de Río Negro",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-rivera-casmer",
+   "name": "CASMER",
+   "country": "UY",
+   "region": "Rivera",
+   "city": "Rivera",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Rivera: CASMER",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-rocha-comero",
+   "name": "COMERO",
+   "country": "UY",
+   "region": "Rocha",
+   "city": "Rocha",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Rocha: COMERO",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-san-jos-amsj",
+   "name": "AMSJ",
+   "country": "UY",
+   "region": "San José",
+   "city": "San José de Mayo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... San José: AMSJ",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-soriano-cams",
+   "name": "CAMS",
+   "country": "UY",
+   "region": "Soriano",
+   "city": "Mercedes",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Soriano: CAMS",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-tacuaremb-comta",
+   "name": "COMTA",
+   "country": "UY",
+   "region": "Tacuarembó",
+   "city": null,
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Tacuarembó: COMTA",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-treinta-y-tres-iac",
+   "name": "IAC",
+   "country": "UY",
+   "region": "Treinta y Tres",
+   "city": "Treinta y Tres",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Treinta y Tres: IAC",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-montevideo-hospital-maciel",
+   "name": "Hospital Maciel",
+   "country": "UY",
+   "region": "Montevideo",
+   "city": "Montevideo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Montevideo: Hospital Maciel",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-montevideo-hospital-policial",
+   "name": "Hospital Policial",
+   "country": "UY",
+   "region": "Montevideo",
+   "city": "Montevideo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Montevideo: Hospital Policial",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-montevideo-hospital-militar",
+   "name": "Hospital Militar",
+   "country": "UY",
+   "region": "Montevideo",
+   "city": "Montevideo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Montevideo: Hospital Militar",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-montevideo-hospital-brit-nico",
+   "name": "Hospital Británico",
+   "country": "UY",
+   "region": "Montevideo",
+   "city": "Montevideo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Montevideo: Hospital Británico",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uy-montevideo-hospital-pasteur",
+   "name": "Hospital Pasteur",
+   "country": "UY",
+   "region": "Montevideo",
+   "city": "Montevideo",
+   "address": null,
+   "phone": null,
+   "emergencyDepartment": null,
+   "cmsId": null,
+   "pin": null,
+   "certs": [
+    {
+     "level": "acute_stroke_ready",
+     "levelRaw": "cuentan con condiciones de desarrollo como centro de ACV; cuentan con condiciones para administrar Fibrinolítico",
+     "source": "Ministerio de Salud Pública (Uruguay), Dirección General de la Salud - respuesta a solicitud de acceso a la información 1/877/2023 (23 mar 2023)",
+     "sourceKind": "government",
+     "validUntil": null,
+     "stale": false,
+     "evidence": {
+      "url": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/2023-05/Res%20337%202023_removed%20%281%29_0.pdf",
+      "excerpt": "Respuesta 8: ... cuentan con condiciones de desarrollo como centro de ACV los siguientes instituciones: ... Montevideo: Hospital Pasteur",
+      "checkedAt": "2026-12-03"
+     }
+    }
+   ]
+  }
+ ]
+}
