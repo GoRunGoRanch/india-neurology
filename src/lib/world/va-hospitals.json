@@ -1,0 +1,1959 @@
+{
+ "source": {
+  "name": "CMS Hospital General Information",
+  "url": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+  "filter": "Hospital Ownership = Veterans Health Administration",
+  "modified": "2026-10-26",
+  "checkedAt": "2026-12-03"
+ },
+ "hospitals": [
+  {
+   "id": "us-va-01014f",
+   "cmsId": "01014F",
+   "name": "Birmingham VA Medical Center",
+   "address": "700 South 19th Street, Birmingham, AL 35233",
+   "city": "Birmingham",
+   "state": "AL",
+   "phone": "(205) 933-4515",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 33.50512,
+    "lng": -86.801303,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-01019f",
+   "cmsId": "01019F",
+   "name": "VA Central Alabama Healthcare System - Montgomery",
+   "address": "215 Perry Hill Road, Montgomery, AL 36109",
+   "city": "Montgomery",
+   "state": "AL",
+   "phone": "(334) 260-4100",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 32.380425,
+    "lng": -86.246614,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-01021f",
+   "cmsId": "01021F",
+   "name": "Tuscaloosa VA Medical Center",
+   "address": "3701 Loop Road East, Tuscaloosa, AL 35404",
+   "city": "Tuscaloosa",
+   "state": "AL",
+   "phone": "(205) 554-2000",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 33.19306,
+    "lng": -87.488591,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-04009f",
+   "cmsId": "04009F",
+   "name": "Fayetteville AR VA Medical Center",
+   "address": "1100 N. College Avenue, Fayetteville, AR 72703",
+   "city": "Fayetteville",
+   "state": "AR",
+   "phone": "(479) 444-5058",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 36.080793,
+    "lng": -94.159292,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-04010f",
+   "cmsId": "04010F",
+   "name": "VA Central Ar. Veterans Healthcare System Lr",
+   "address": "4300 West Seventh Street, Little Rock, AR 72205",
+   "city": "Little Rock",
+   "state": "AR",
+   "phone": "(501) 257-1000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 34.744937,
+    "lng": -92.321176,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-03012f",
+   "cmsId": "03012F",
+   "name": "Phoenix VA Medical Center",
+   "address": "650 E. Indian School Road, Phoenix, AZ 85012",
+   "city": "Phoenix",
+   "state": "AZ",
+   "phone": "(602) 222-6444",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 33.49484,
+    "lng": -112.066786,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-03033f",
+   "cmsId": "03033F",
+   "name": "VA Northern Arizona Healthcare System",
+   "address": "500 Highway 89 North, Prescott, AZ 86313",
+   "city": "Prescott",
+   "state": "AZ",
+   "phone": "(928) 445-4860",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 34.55301,
+    "lng": -112.453588,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-03013f",
+   "cmsId": "03013F",
+   "name": "VA S. Arizona Healthcare System",
+   "address": "3601 South Sixth Avenue, Tucson, AZ 85723",
+   "city": "Tucson",
+   "state": "AZ",
+   "phone": "(520) 629-1821",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 32.182108,
+    "lng": -110.968054,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-05025f",
+   "cmsId": "05025F",
+   "name": "Fresno VA Medical Center (VA Central California Healthcare System)",
+   "address": "2615 E. Clinton Avenue, Fresno, CA 93703",
+   "city": "Fresno",
+   "state": "CA",
+   "phone": "(559) 228-5338",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 36.772331,
+    "lng": -119.780256,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-05127f",
+   "cmsId": "05127F",
+   "name": "Loma Linda VA Medical Center",
+   "address": "11201 Benton Street, Loma Linda, CA 92357",
+   "city": "Loma Linda",
+   "state": "CA",
+   "phone": "(909) 825-7084",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 34.051019,
+    "lng": -117.252324,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-05027f",
+   "cmsId": "05027F",
+   "name": "VA Long Beach Healthcare System",
+   "address": "5901 E. Seventh Street, Long Beach, CA 90822",
+   "city": "Long Beach",
+   "state": "CA",
+   "phone": "(562) 826-8000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 33.775376,
+    "lng": -118.118873,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-05128f",
+   "cmsId": "05128F",
+   "name": "VA Greater Los Angeles Healthcare System",
+   "address": "11301 Wilshire Blvd., Los Angeles, CA 90073",
+   "city": "Los Angeles",
+   "state": "CA",
+   "phone": "(310) 478-3711",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 34.052752,
+    "lng": -118.452684,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-05030f",
+   "cmsId": "05030F",
+   "name": "VA N California Healthcare System",
+   "address": "10535 Hospital Way, Mather, CA 95655",
+   "city": "Mather",
+   "state": "CA",
+   "phone": "(800) 382-8387",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 38.571753,
+    "lng": -121.297359,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-05031f",
+   "cmsId": "05031F",
+   "name": "Palo Alto VA Medical Center",
+   "address": "3801 Miranda Avenue, Palo Alto, CA 94304",
+   "city": "Palo Alto",
+   "state": "CA",
+   "phone": "(650) 858-3939",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 37.402891,
+    "lng": -122.141739,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-05114f",
+   "cmsId": "05114F",
+   "name": "VA San Diego Healthcare System",
+   "address": "3350 La Jolla Village Drive, San Diego, CA 92161",
+   "city": "San Diego",
+   "state": "CA",
+   "phone": "(858) 552-8585",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 32.874871,
+    "lng": -117.231582,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-05130f",
+   "cmsId": "05130F",
+   "name": "San Francisco VA Medical Center",
+   "address": "4150 Clement Street, San Francisco, CA 94121",
+   "city": "San Francisco",
+   "state": "CA",
+   "phone": "(415) 221-4810",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 37.781126,
+    "lng": -122.50541,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-06005f",
+   "cmsId": "06005F",
+   "name": "VA Eastern Colorado Healthcare System",
+   "address": "1700 North Wheeling Street, Aurora, CO 80045",
+   "city": "Aurora",
+   "state": "CO",
+   "phone": "(303) 399-8020",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.741411,
+    "lng": -104.830923,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-06007f",
+   "cmsId": "06007F",
+   "name": "Grand Junction VA Medical Center",
+   "address": "2121 N. Avenue, Grand Junction, CO 81501",
+   "city": "Grand Junction",
+   "state": "CO",
+   "phone": "(970) 244-1329",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.075671,
+    "lng": -108.541485,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-07003f",
+   "cmsId": "07003F",
+   "name": "West Haven VA Medical Center",
+   "address": "950 Campbell Avenue, West Haven, CT 06516",
+   "city": "West Haven",
+   "state": "CT",
+   "phone": "(203) 932-5711",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.284683,
+    "lng": -72.957475,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-09002f",
+   "cmsId": "09002F",
+   "name": "Washington DC VA Medical Center",
+   "address": "50 Irving Street N.W., Washington, DC 20422",
+   "city": "Washington",
+   "state": "DC",
+   "phone": "(202) 745-8000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 38.931125,
+    "lng": -77.010896,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-08002f",
+   "cmsId": "08002F",
+   "name": "Wilmington VA Medical Center",
+   "address": "1601 Kirkwood Highway, Wilmington, DE 19805",
+   "city": "Wilmington",
+   "state": "DE",
+   "phone": "(302) 994-2511",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.738855,
+    "lng": -75.605258,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-10009f",
+   "cmsId": "10009F",
+   "name": "Bay Pines VA Medical Center",
+   "address": "10000 Bay Pines Blvd., Bay Pines, FL 33744",
+   "city": "Bay Pines",
+   "state": "FL",
+   "phone": "(727) 398-6661",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 27.813637,
+    "lng": -82.76796,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-10057f",
+   "cmsId": "10057F",
+   "name": "VA North Florida/South Georgia Healthcare System - Gainesville",
+   "address": "1601 S W Archer Road, Gainesville, FL 32608",
+   "city": "Gainesville",
+   "state": "FL",
+   "phone": "(352) 376-1611",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 29.637035,
+    "lng": -82.34578,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-10015f",
+   "cmsId": "10015F",
+   "name": "VA North Florida/South Georgia Healthcare System - Lake City",
+   "address": "619 South Marion Avenue, Lake City, FL 32025",
+   "city": "Lake City",
+   "state": "FL",
+   "phone": "(386) 755-3016",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 30.183014,
+    "lng": -82.636913,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-10064f",
+   "cmsId": "10064F",
+   "name": "Miami VA Medical Center",
+   "address": "1201 N W 16th Street, Miami, FL 33125",
+   "city": "Miami",
+   "state": "FL",
+   "phone": "(305) 324-4455",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 25.790514,
+    "lng": -80.215139,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-10099f",
+   "cmsId": "10099F",
+   "name": "Orlando VA Medical Center",
+   "address": "13800 Veterans Way, Orlando, FL 32827",
+   "city": "Orlando",
+   "state": "FL",
+   "phone": "(407) 631-1000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 28.365787,
+    "lng": -81.273022,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-10063f",
+   "cmsId": "10063F",
+   "name": "Tampa VA Medical Center",
+   "address": "13000 Bruce B Downs Blvd., Tampa, FL 33612",
+   "city": "Tampa",
+   "state": "FL",
+   "phone": "(813) 972-2000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 28.064686,
+    "lng": -82.426154,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-10065f",
+   "cmsId": "10065F",
+   "name": "W Palm Beach VA Medical Center",
+   "address": "7305 N. Military Trail, West Palm Beach, FL 33410",
+   "city": "West Palm Beach",
+   "state": "FL",
+   "phone": "(561) 422-8600",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 26.784337,
+    "lng": -80.107412,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-11030f",
+   "cmsId": "11030F",
+   "name": "Augusta VA Medical Center",
+   "address": "1 Freedom Way, Augusta, GA 30904",
+   "city": "Augusta",
+   "state": "GA",
+   "phone": "(706) 823-2201",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 33.468384,
+    "lng": -82.02538,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-11029f",
+   "cmsId": "11029F",
+   "name": "Decatur (Atlanta) VA Medical Center",
+   "address": "1670 Clairmont Road, Decatur, GA 30033",
+   "city": "Decatur",
+   "state": "GA",
+   "phone": "(404) 321-6111",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 33.802761,
+    "lng": -84.310491,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-11031f",
+   "cmsId": "11031F",
+   "name": "Dublin VA Medical Center",
+   "address": "1826 Veterans Boulevard, Dublin, GA 31021",
+   "city": "Dublin",
+   "state": "GA",
+   "phone": "(478) 277-2701",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 32.540678,
+    "lng": -82.946848,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-16003f",
+   "cmsId": "16003F",
+   "name": "VA Central Iowa Healthcare System",
+   "address": "3600 30th Street, Des Moines, IA 50310",
+   "city": "Des Moines",
+   "state": "IA",
+   "phone": "(515) 699-5999",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.625978,
+    "lng": -93.658771,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-16004f",
+   "cmsId": "16004F",
+   "name": "Iowa City VA Medical Center",
+   "address": "601 Highway 6 West, Iowa City, IA 52246",
+   "city": "Iowa City",
+   "state": "IA",
+   "phone": "(319) 338-0581",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.663817,
+    "lng": -91.547759,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-13003f",
+   "cmsId": "13003F",
+   "name": "Boise VA Medical Center",
+   "address": "500 W. Fort Street, Boise, ID 83702",
+   "city": "Boise",
+   "state": "ID",
+   "phone": "(208) 422-1000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 43.619442,
+    "lng": -116.194855,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-14003f",
+   "cmsId": "14003F",
+   "name": "Jesse Brown VA Medical Center - VA Chicago Healthcare System",
+   "address": "820 S Damen Street, Chicago, IL 60612",
+   "city": "Chicago",
+   "state": "IL",
+   "phone": "(312) 569-8387",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.871191,
+    "lng": -87.676452,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-14004f",
+   "cmsId": "14004F",
+   "name": "VA Illiana Healthcare System - Danville",
+   "address": "1900 E. Main, Danville, IL 61832",
+   "city": "Danville",
+   "state": "IL",
+   "phone": "(217) 554-3000",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 40.13173,
+    "lng": -87.59313,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-14007f",
+   "cmsId": "14007F",
+   "name": "Hines VA Medical Center",
+   "address": "5000 South 5th Avenue, Hines, IL 60141",
+   "city": "Hines",
+   "state": "IL",
+   "phone": "(708) 202-8387",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.857456,
+    "lng": -87.840035,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-14008f",
+   "cmsId": "14008F",
+   "name": "Marion IL VA Medical Center",
+   "address": "2401 West Main, Marion, IL 62959",
+   "city": "Marion",
+   "state": "IL",
+   "phone": "(618) 997-5311",
+   "emergencyDepartment": true,
+   "pin": null
+  },
+  {
+   "id": "us-va-14034f",
+   "cmsId": "14034F",
+   "name": "North Chicago VA Medical Center",
+   "address": "3001 Greenbay Road, North Chicago, IL 60064",
+   "city": "North Chicago",
+   "state": "IL",
+   "phone": "(847) 688-1900",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 42.308546,
+    "lng": -87.86245,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-15003f",
+   "cmsId": "15003F",
+   "name": "Indianapolis VA Medical Center",
+   "address": "1481 W. Tenth Street, Indianapolis, IN 46202",
+   "city": "Indianapolis",
+   "state": "IN",
+   "phone": "(317) 554-0000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.779687,
+    "lng": -86.187396,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-15004f",
+   "cmsId": "15004F",
+   "name": "VA N. Indiana Healthcare System",
+   "address": "1700 E. 38th Street, Marion, IN 46953",
+   "city": "Marion",
+   "state": "IN",
+   "phone": "(765) 674-3321",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 40.523703,
+    "lng": -85.637207,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-17005f",
+   "cmsId": "17005F",
+   "name": "VA Eastern Kansas Healthcare System",
+   "address": "2200 SW Gage Boulevard, Topeka, KS 66622",
+   "city": "Topeka",
+   "state": "KS",
+   "phone": "(913) 682-2000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.027382,
+    "lng": -95.724883,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-17008f",
+   "cmsId": "17008F",
+   "name": "Wichita VA Medical Center",
+   "address": "5500 E. Kellog, Wichita, KS 67218",
+   "city": "Wichita",
+   "state": "KS",
+   "phone": "(316) 685-2221",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 37.679813,
+    "lng": -97.276493,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-18007f",
+   "cmsId": "18007F",
+   "name": "Lexington VA Medical Center",
+   "address": "1101 Veterans Drive, Lexington, KY 40502",
+   "city": "Lexington",
+   "state": "KY",
+   "phone": "(859) 233-4511",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 38.028851,
+    "lng": -84.506421,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-18006f",
+   "cmsId": "18006F",
+   "name": "Louisville VA Medical Center",
+   "address": "800 Zorn Avenue, Louisville, KY 40206",
+   "city": "Louisville",
+   "state": "KY",
+   "phone": "(502) 287-4000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 38.270775,
+    "lng": -85.694075,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-19047f",
+   "cmsId": "19047F",
+   "name": "Southeast Louisiana Veterans Health Care System",
+   "address": "2400 Canal Street, New Orleans, LA 70119",
+   "city": "New Orleans",
+   "state": "LA",
+   "phone": "(800) 935-8387",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 29.963227,
+    "lng": -90.084145,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-19043f",
+   "cmsId": "19043F",
+   "name": "Alexandria VA Medical Center",
+   "address": "2495 Shreveport Highway 71 N, Pineville, LA 71360",
+   "city": "Pineville",
+   "state": "LA",
+   "phone": "(318) 473-0010",
+   "emergencyDepartment": false,
+   "pin": null
+  },
+  {
+   "id": "us-va-19048f",
+   "cmsId": "19048F",
+   "name": "Overton Brooks VA Medical Center (Shreveport)",
+   "address": "510 East Stoner Avenue, Shreveport, LA 71101",
+   "city": "Shreveport",
+   "state": "LA",
+   "phone": "(318) 424-6037",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 32.500048,
+    "lng": -93.721942,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-22001f",
+   "cmsId": "22001F",
+   "name": "Bedford VA Medical Center",
+   "address": "200 Springs Road, Bedford, MA 01730",
+   "city": "Bedford",
+   "state": "MA",
+   "phone": "(781) 275-7500",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 42.50498,
+    "lng": -71.274161,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-22010f",
+   "cmsId": "22010F",
+   "name": "VA Boston Healthcare System - Jamaica Plain",
+   "address": "150 S. Huntington Avenue, Jamaica Plain, MA 02130",
+   "city": "Jamaica Plain",
+   "state": "MA",
+   "phone": "(617) 232-9500",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 42.327441,
+    "lng": -71.110903,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-22009f",
+   "cmsId": "22009F",
+   "name": "Northampton VA Medical Center",
+   "address": "421 N Main St, Leeds, MA 01053",
+   "city": "Leeds",
+   "state": "MA",
+   "phone": "(413) 584-4040",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 42.346067,
+    "lng": -72.683842,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-21020f",
+   "cmsId": "21020F",
+   "name": "VA Maryland Healthcare System - Baltimore",
+   "address": "10 North Greene Street, Baltimore, MD 21201",
+   "city": "Baltimore",
+   "state": "MD",
+   "phone": "(410) 605-7016",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.289321,
+    "lng": -76.623777,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-21010f",
+   "cmsId": "21010F",
+   "name": "VA Maryland Healthcare System - Perry Point",
+   "address": "VA Medical Center, Perry Point, MD 21902",
+   "city": "Perry Point",
+   "state": "MD",
+   "phone": "(410) 642-2411",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 39.552905,
+    "lng": -76.064488,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-20003f",
+   "cmsId": "20003F",
+   "name": "Togus VA Medical Center",
+   "address": "1 VA Center, Augusta, ME 04330",
+   "city": "Augusta",
+   "state": "ME",
+   "phone": "(207) 623-8411",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 44.273742,
+    "lng": -69.701831,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-23011f",
+   "cmsId": "23011F",
+   "name": "VA Ann Arbor Healthcare System",
+   "address": "2215 Fuller Road, Ann Arbor, MI 48105",
+   "city": "Ann Arbor",
+   "state": "MI",
+   "phone": "(734) 769-7100",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 42.287581,
+    "lng": -83.714698,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-23012f",
+   "cmsId": "23012F",
+   "name": "Battle Creek VA Medical Center",
+   "address": "5500 Armstrong Rd., Battle Creek, MI 49037",
+   "city": "Battle Creek",
+   "state": "MI",
+   "phone": "(269) 966-5600",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 42.342583,
+    "lng": -85.297838,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-23037f",
+   "cmsId": "23037F",
+   "name": "Detroit (John D. Dingell) VA Medical Center",
+   "address": "4646 John R., Detroit, MI 48201",
+   "city": "Detroit",
+   "state": "MI",
+   "phone": "(313) 576-1000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 42.355154,
+    "lng": -83.060329,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-23005f",
+   "cmsId": "23005F",
+   "name": "Iron Mountain MI VA Medical Center",
+   "address": "325 East H Street, Iron Mountain, MI 49801",
+   "city": "Iron Mountain",
+   "state": "MI",
+   "phone": "(906) 774-3300",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 45.811494,
+    "lng": -88.063436,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-24003f",
+   "cmsId": "24003F",
+   "name": "Minneapolis VA Medical Center",
+   "address": "One Veterans Drive, Minneapolis, MN 55417",
+   "city": "Minneapolis",
+   "state": "MN",
+   "phone": "(612) 725-2000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 44.901951,
+    "lng": -93.20397,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-24002f",
+   "cmsId": "24002F",
+   "name": "St Cloud VA Medical Center",
+   "address": "4801 Veterans Drive, St. Cloud, MN 56303",
+   "city": "St. Cloud",
+   "state": "MN",
+   "phone": "(320) 252-1670",
+   "emergencyDepartment": false,
+   "pin": null
+  },
+  {
+   "id": "us-va-26023f",
+   "cmsId": "26023F",
+   "name": "Columbia MO VA Medical Center",
+   "address": "800 Hospital Dr, Columbia, MO 65201",
+   "city": "Columbia",
+   "state": "MO",
+   "phone": "(573) 814-6000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 38.93754,
+    "lng": -92.32853,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-26004f",
+   "cmsId": "26004F",
+   "name": "Kansas City VA Medical Center",
+   "address": "4801 Linwood Blvd., Kansas City, MO 64128",
+   "city": "Kansas City",
+   "state": "MO",
+   "phone": "(816) 861-4700",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.067204,
+    "lng": -94.527764,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-26007f",
+   "cmsId": "26007F",
+   "name": "Poplar Bluff VA Medical Center",
+   "address": "1500 N. Westwood Blvd., Poplar Bluff, MO 63901",
+   "city": "Poplar Bluff",
+   "state": "MO",
+   "phone": "(573) 686-4151",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 36.77151,
+    "lng": -90.417944,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-26009f",
+   "cmsId": "26009F",
+   "name": "St Louis-John Cochran VA Medical Center",
+   "address": "915 North Grand, St. Louis, MO 63106",
+   "city": "St. Louis",
+   "state": "MO",
+   "phone": "(314) 652-4100",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 38.641421,
+    "lng": -90.22993,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-25042f",
+   "cmsId": "25042F",
+   "name": "VA Gulf Coast Healthcare System",
+   "address": "400 Veterans Avenue, Biloxi, MS 39531",
+   "city": "Biloxi",
+   "state": "MS",
+   "phone": "(228) 523-5000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 30.412898,
+    "lng": -88.94603,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-25043f",
+   "cmsId": "25043F",
+   "name": "G. V. (Sonny) Montgomery VA Medical Center (Jackson)",
+   "address": "1500 E. Woodrow Wilson Drive, Jackson, MS 39216",
+   "city": "Jackson",
+   "state": "MS",
+   "phone": "(601) 362-4471",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 32.328218,
+    "lng": -90.167436,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-27003f",
+   "cmsId": "27003F",
+   "name": "VA Montana Healthcare System",
+   "address": "3687 Veterans Drive, Fort Harrison, MT 59636",
+   "city": "Fort Harrison",
+   "state": "MT",
+   "phone": "(406) 447-7900",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 46.618708,
+    "lng": -112.10229,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-34036f",
+   "cmsId": "34036F",
+   "name": "Asheville-Oteen VA Medical Center",
+   "address": "1100 Tunnel Road, Asheville, NC 28805",
+   "city": "Asheville",
+   "state": "NC",
+   "phone": "(828) 298-7911",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 35.587244,
+    "lng": -82.485491,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-34012f",
+   "cmsId": "34012F",
+   "name": "Durham VA Medical Center",
+   "address": "508 Fulton Street, Durham, NC 27705",
+   "city": "Durham",
+   "state": "NC",
+   "phone": "(919) 286-0411",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 36.008931,
+    "lng": -78.937345,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-34013f",
+   "cmsId": "34013F",
+   "name": "Fayetteville NC VA Medical Center",
+   "address": "2300 Ramsey Street, Fayetteville, NC 28301",
+   "city": "Fayetteville",
+   "state": "NC",
+   "phone": "(910) 488-2120",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 35.08872,
+    "lng": -78.87853,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-34017f",
+   "cmsId": "34017F",
+   "name": "W.G. (Bill) Hefner Salisbury VA Medical Center (Salsbury)",
+   "address": "1601 Brenner Avenue, Salisbury, NC 28144",
+   "city": "Salisbury",
+   "state": "NC",
+   "phone": "(704) 638-9000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 35.680513,
+    "lng": -80.487491,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-35002f",
+   "cmsId": "35002F",
+   "name": "Fargo VA Medical Center",
+   "address": "2101 Elm Street, Fargo, ND 58102",
+   "city": "Fargo",
+   "state": "ND",
+   "phone": "(701) 232-3241",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 46.906144,
+    "lng": -96.776783,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-28006f",
+   "cmsId": "28006F",
+   "name": "Omaha VA Medical Center (VA Nebraska Western Iowa Healthcare System)",
+   "address": "4101 Woolworth Avenue, Omaha, NE 68105",
+   "city": "Omaha",
+   "state": "NE",
+   "phone": "(402) 346-8800",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.245088,
+    "lng": -95.97478,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-31001f",
+   "cmsId": "31001F",
+   "name": "VA New Jersey Health Care System",
+   "address": "385 Tremont Avenue, East Orange, NJ 07018",
+   "city": "East Orange",
+   "state": "NJ",
+   "phone": "(973) 676-1000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 40.758998,
+    "lng": -74.243283,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-32005f",
+   "cmsId": "32005F",
+   "name": "VA New Mexico Healthcare System",
+   "address": "1501 San Pedro Drive SE, Albuquerque, NM 87108",
+   "city": "Albuquerque",
+   "state": "NM",
+   "phone": "(505) 256-2889",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 35.054029,
+    "lng": -106.577749,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-29004f",
+   "cmsId": "29004F",
+   "name": "VA Southern Nevada Healthcare System",
+   "address": "6900 North Pecos Road, N. Las Vegas, NV 89086",
+   "city": "N. Las Vegas",
+   "state": "NV",
+   "phone": "(702) 791-9024",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 36.288521,
+    "lng": -115.098487,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-29002f",
+   "cmsId": "29002F",
+   "name": "VA Sierra Nevada Healthcare System",
+   "address": "975 Kirman Avenue, Reno, NV 89502",
+   "city": "Reno",
+   "state": "NV",
+   "phone": "(775) 328-1263",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.515739,
+    "lng": -119.798552,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-33009f",
+   "cmsId": "33009F",
+   "name": "Albany VA Medical Center",
+   "address": "113 Holland Avenue, Albany, NY 12208",
+   "city": "Albany",
+   "state": "NY",
+   "phone": "(518) 626-5000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 42.648638,
+    "lng": -73.773697,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-33011f",
+   "cmsId": "33011F",
+   "name": "Bath VA Medical Center",
+   "address": "76 Veterans Ave., Bath, NY 14810",
+   "city": "Bath",
+   "state": "NY",
+   "phone": "(607) 664-4000",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 42.346032,
+    "lng": -77.347352,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-33016f",
+   "cmsId": "33016F",
+   "name": "Bronx VA Medical Center",
+   "address": "130 West Kingsbridge Road, Bronx, NY 10468",
+   "city": "Bronx",
+   "state": "NY",
+   "phone": "(718) 584-9000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 40.869135,
+    "lng": -73.90316,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-33020f",
+   "cmsId": "33020F",
+   "name": "VA New York Harbor Healthcare System - Brooklyn",
+   "address": "800 Poly Place, Brooklyn, NY 11209",
+   "city": "Brooklyn",
+   "state": "NY",
+   "phone": "(718) 836-6600",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 40.610281,
+    "lng": -74.027011,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-33012f",
+   "cmsId": "33012F",
+   "name": "Upstate New York VA Healthcare System (Western NY VA Healthcare System)",
+   "address": "3495 Bailey Avenue, Buffalo, NY 14215",
+   "city": "Buffalo",
+   "state": "NY",
+   "phone": "(716) 862-3611",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 42.953459,
+    "lng": -78.813707,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-33015f",
+   "cmsId": "33015F",
+   "name": "VA Hudson Valley Healthcare System",
+   "address": "2094 Albany Post Road, Montrose, NY 10548",
+   "city": "Montrose",
+   "state": "NY",
+   "phone": "(914) 737-4400",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 41.245118,
+    "lng": -73.926436,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-33017f",
+   "cmsId": "33017F",
+   "name": "VA New York Harbor Healthcare System - Ny Div.",
+   "address": "423 East 23rd Street, New York, NY 10010",
+   "city": "New York",
+   "state": "NY",
+   "phone": "(212) 686-7500",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 40.736625,
+    "lng": -73.977963,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-33019f",
+   "cmsId": "33019F",
+   "name": "Northport VA Medical Center",
+   "address": "79 Middleville Road, Northport, NY 11768",
+   "city": "Northport",
+   "state": "NY",
+   "phone": "(516) 261-4400",
+   "emergencyDepartment": true,
+   "pin": null
+  },
+  {
+   "id": "us-va-33024f",
+   "cmsId": "33024F",
+   "name": "Syracuse VA Medical Center",
+   "address": "800 Irving Ave., Syracuse, NY 13210",
+   "city": "Syracuse",
+   "state": "NY",
+   "phone": "(315) 425-4400",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 43.039379,
+    "lng": -76.138106,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-36008f",
+   "cmsId": "36008F",
+   "name": "Chillicothe VA Medical Center",
+   "address": "17273 State Route 104, Chillicothe, OH 45601",
+   "city": "Chillicothe",
+   "state": "OH",
+   "phone": "(740) 773-1141",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 39.389306,
+    "lng": -83.012356,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-36003f",
+   "cmsId": "36003F",
+   "name": "Cincinnati VA Medical Center",
+   "address": "3200 Vine Street, Cincinnati, OH 45220",
+   "city": "Cincinnati",
+   "state": "OH",
+   "phone": "(513) 861-3100",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.138898,
+    "lng": -84.5085,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-36001f",
+   "cmsId": "36001F",
+   "name": "Louis Stokes Cleveland VA Medical Center",
+   "address": "10701 East Blvd, Cleveland, OH 44106",
+   "city": "Cleveland",
+   "state": "OH",
+   "phone": "(216) 791-3800",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.512622,
+    "lng": -81.613368,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-36007f",
+   "cmsId": "36007F",
+   "name": "Dayton VA Medical Center",
+   "address": "4100 West Third Street, Dayton, OH 45428",
+   "city": "Dayton",
+   "state": "OH",
+   "phone": "(937) 268-6511",
+   "emergencyDepartment": true,
+   "pin": null
+  },
+  {
+   "id": "us-va-37012f",
+   "cmsId": "37012F",
+   "name": "Muskogee VA Medical Center",
+   "address": "1011 Honor Heights Drive, Muskogee, OK 74401",
+   "city": "Muskogee",
+   "state": "OK",
+   "phone": "(918) 577-3000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 35.763926,
+    "lng": -95.413268,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-37014f",
+   "cmsId": "37014F",
+   "name": "Oklahoma City VA Medical Center",
+   "address": "921 NE 13th Street, Oklahoma City, OK 73104",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "phone": "(405) 270-0501",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 35.482462,
+    "lng": -97.496507,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-38003f",
+   "cmsId": "38003F",
+   "name": "Portland VA Medical Center",
+   "address": "3710 SW US Veterans Hospital, Portland, OR 97239",
+   "city": "Portland",
+   "state": "OR",
+   "phone": "(503) 220-8262",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 45.496416,
+    "lng": -122.684453,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-38004f",
+   "cmsId": "38004F",
+   "name": "VA Roseburg Healthcare System",
+   "address": "913 NW Garden Valley Blvd., Roseburg, OR 97471",
+   "city": "Roseburg",
+   "state": "OR",
+   "phone": "(541) 440-1000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 43.229197,
+    "lng": -123.368957,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-39001f",
+   "cmsId": "39001F",
+   "name": "James E. Van Zandt VA Medical Center (Altoona)",
+   "address": "2907 Pleasant Valley Boulevard, Altoona, PA 16602",
+   "city": "Altoona",
+   "state": "PA",
+   "phone": "(814) 943-8164",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 40.490218,
+    "lng": -78.397678,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-39004f",
+   "cmsId": "39004F",
+   "name": "Coatesville VA Medical Center",
+   "address": "1400 Black Horse Hill Road, Coatesville, PA 19320",
+   "city": "Coatesville",
+   "state": "PA",
+   "phone": "(610) 384-7711",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 39.998617,
+    "lng": -75.800499,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-39005f",
+   "cmsId": "39005F",
+   "name": "Erie VA Medical Center",
+   "address": "135 East 38th Street, Erie, PA 16504",
+   "city": "Erie",
+   "state": "PA",
+   "phone": "(814) 860-2576",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 42.102913,
+    "lng": -80.064825,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-39006f",
+   "cmsId": "39006F",
+   "name": "Lebanon VA Medical Center",
+   "address": "1700 South Lincoln Avenue, Lebanon, PA 17042",
+   "city": "Lebanon",
+   "state": "PA",
+   "phone": "(717) 228-5901",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 40.313111,
+    "lng": -76.407362,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-39009f",
+   "cmsId": "39009F",
+   "name": "Philadelphia VA Medical Center",
+   "address": "3900 Woodland Avenue, Philadelphia, PA 19104",
+   "city": "Philadelphia",
+   "state": "PA",
+   "phone": "(215) 823-5857",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.949687,
+    "lng": -75.201452,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-39012f",
+   "cmsId": "39012F",
+   "name": "VA Pittsburgh Healthcare System - Univ Dr",
+   "address": "University Drive, Pittsburgh, PA 15240",
+   "city": "Pittsburgh",
+   "state": "PA",
+   "phone": "(412) 688-6100",
+   "emergencyDepartment": true,
+   "pin": null
+  },
+  {
+   "id": "us-va-39013f",
+   "cmsId": "39013F",
+   "name": "Wilkes Barre VA Medical Center",
+   "address": "1111 East End Boulevard, Wilkes-Barre, PA 18711",
+   "city": "Wilkes-Barre",
+   "state": "PA",
+   "phone": "(570) 824-3521",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.249262,
+    "lng": -75.836188,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-40003f",
+   "cmsId": "40003F",
+   "name": "San Juan VA Medical Center",
+   "address": "10 Calle Casia, San Juan, PR 00921",
+   "city": "San Juan",
+   "state": "PR",
+   "phone": "(800) 449-8729",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 18.390797,
+    "lng": -66.079615,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-41005f",
+   "cmsId": "41005F",
+   "name": "Providence VA Medical Center",
+   "address": "830 Chalkstone Avenue, Providence, RI 02908",
+   "city": "Providence",
+   "state": "RI",
+   "phone": "(401) 457-3042",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.833575,
+    "lng": -71.43566,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-42029f",
+   "cmsId": "42029F",
+   "name": "Charleston VA Medical Center",
+   "address": "109 Bee Street, Charleston, SC 29401",
+   "city": "Charleston",
+   "state": "SC",
+   "phone": "(843) 577-5011",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 32.785073,
+    "lng": -79.953888,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-42011f",
+   "cmsId": "42011F",
+   "name": "Columbia SC VA Medical Center",
+   "address": "6439 Garners Ferry Road, Columbia, SC 29209",
+   "city": "Columbia",
+   "state": "SC",
+   "phone": "(803) 695-7980",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 33.98,
+    "lng": -80.961896,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-43002f",
+   "cmsId": "43002F",
+   "name": "VA Black Hills Healthcare System",
+   "address": "113 Comanche Road, Fort Meade, SD 57741",
+   "city": "Fort Meade",
+   "state": "SD",
+   "phone": "(605) 347-2511",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 44.412043,
+    "lng": -103.467737,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-43005f",
+   "cmsId": "43005F",
+   "name": "Sioux Falls VA Medical Center",
+   "address": "2501 West 22nd Street, Sioux Falls, SD 57117",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "phone": "(605) 336-3230",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 43.532988,
+    "lng": -96.757639,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-44013f",
+   "cmsId": "44013F",
+   "name": "Memphis VA Medical Center",
+   "address": "116 N Pauline St, Memphis, TN 38105",
+   "city": "Memphis",
+   "state": "TN",
+   "phone": "(901) 523-8990",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 35.145267,
+    "lng": -90.028215,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-44016f",
+   "cmsId": "44016F",
+   "name": "Mountain Home VA Medical Center",
+   "address": "Corner of Lamont Street and Veterans Way, Mountain Home, TN 37684",
+   "city": "Mountain Home",
+   "state": "TN",
+   "phone": "(423) 926-1171",
+   "emergencyDepartment": true,
+   "pin": null
+  },
+  {
+   "id": "us-va-44017f",
+   "cmsId": "44017F",
+   "name": "VA Middle Tennessee Healthcare System - Murfreesboro",
+   "address": "3400 Lebanon Pike, Murfreesboro, TN 37129",
+   "city": "Murfreesboro",
+   "state": "TN",
+   "phone": "(615) 867-6000",
+   "emergencyDepartment": false,
+   "pin": null
+  },
+  {
+   "id": "us-va-44018f",
+   "cmsId": "44018F",
+   "name": "VA Middle Tennessee Healthcare System",
+   "address": "1310 24th Avenue South, Nashville, TN 37212",
+   "city": "Nashville",
+   "state": "TN",
+   "phone": "(615) 327-5332",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 36.142355,
+    "lng": -86.804737,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-45060f",
+   "cmsId": "45060F",
+   "name": "VA Amarillo Healthcare System",
+   "address": "6010 Amarillo Blvd. West, Amarillo, TX 79106",
+   "city": "Amarillo",
+   "state": "TX",
+   "phone": "(806) 355-9703",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 35.202808,
+    "lng": -101.905704,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-45066f",
+   "cmsId": "45066F",
+   "name": "Dallas VA Medical Center (VA North Texas Healthcare System)",
+   "address": "4500 S. Lancaster Road, Dallas, TX 75216",
+   "city": "Dallas",
+   "state": "TX",
+   "phone": "(214) 742-8387",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 32.69166,
+    "lng": -96.791888,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-45074f",
+   "cmsId": "45074F",
+   "name": "Houston VA Medical Center",
+   "address": "2002 Holcombe Blvd., Houston, TX 77030",
+   "city": "Houston",
+   "state": "TX",
+   "phone": "(713) 794-7100",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 29.705917,
+    "lng": -95.390067,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-45090f",
+   "cmsId": "45090F",
+   "name": "San Antonio VA Medical Center (VA South Texas Healthcare System)",
+   "address": "7400 Merton Minter Blvd., San Antonio, TX 78229",
+   "city": "San Antonio",
+   "state": "TX",
+   "phone": "(210) 617-5300",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 29.508351,
+    "lng": -98.580919,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-45086f",
+   "cmsId": "45086F",
+   "name": "Temple VA Medical Center (VA Central Texas Healthcare System)",
+   "address": "1901 Veterans Memorial Drive, Temple, TX 76504",
+   "city": "Temple",
+   "state": "TX",
+   "phone": "(254) 778-4811",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 31.077044,
+    "lng": -97.345722,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-46002f",
+   "cmsId": "46002F",
+   "name": "VA Salt Lake City Healthcare - George E. Wahlen VA Medical Center",
+   "address": "500 Foothill Blvd., Salt Lake City, UT 84148",
+   "city": "Salt Lake City",
+   "state": "UT",
+   "phone": "(801) 584-1211",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 40.756176,
+    "lng": -111.834687,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-49006f",
+   "cmsId": "49006F",
+   "name": "Hampton VA Medical Center",
+   "address": "100 Emancipation Drive, Hampton, VA 23667",
+   "city": "Hampton",
+   "state": "VA",
+   "phone": "(757) 722-9961",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 37.022481,
+    "lng": -76.330756,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-49010f",
+   "cmsId": "49010F",
+   "name": "Richmond VA Medical Center",
+   "address": "1201 Broad Rock Boulevard, Richmond, VA 23249",
+   "city": "Richmond",
+   "state": "VA",
+   "phone": "(804) 675-5000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 37.496345,
+    "lng": -77.465643,
+    "source": "osm_va_hospital"
+   }
+  },
+  {
+   "id": "us-va-49011f",
+   "cmsId": "49011F",
+   "name": "Salem VA Medical Center",
+   "address": "1970 Roanoke Boulevard, Salem, VA 24153",
+   "city": "Salem",
+   "state": "VA",
+   "phone": "(540) 982-2463",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 37.27675,
+    "lng": -80.021763,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-47001f",
+   "cmsId": "47001F",
+   "name": "White River Jct VA Medical Center",
+   "address": "163 Veterans Drive, White River Junction, VT 05009",
+   "city": "White River Junction",
+   "state": "VT",
+   "phone": "(802) 295-9363",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 43.64803,
+    "lng": -72.34267,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-50030f",
+   "cmsId": "50030F",
+   "name": "Seattle VA Medical Center (VA Puget Sound Healthcare System)",
+   "address": "1660 S. Columbian Way, Seattle, WA 98108",
+   "city": "Seattle",
+   "state": "WA",
+   "phone": "(206) 764-2299",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 47.562152,
+    "lng": -122.31116,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-50011f",
+   "cmsId": "50011F",
+   "name": "Spokane VA Medical Center",
+   "address": "4815 N. Assembly Street, Spokane, WA 99205",
+   "city": "Spokane",
+   "state": "WA",
+   "phone": "(509) 434-7000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 47.701449,
+    "lng": -117.475636,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-52004f",
+   "cmsId": "52004F",
+   "name": "Madison VA Medical Center",
+   "address": "2500 Overlook Terrace, Madison, WI 53705",
+   "city": "Madison",
+   "state": "WI",
+   "phone": "(608) 256-1901",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 43.074014,
+    "lng": -89.428971,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-52003f",
+   "cmsId": "52003F",
+   "name": "Milwaukee VA Medical Center",
+   "address": "5000 W. National Avenue, Milwaukee, WI 53295",
+   "city": "Milwaukee",
+   "state": "WI",
+   "phone": "(414) 384-2000",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 43.020269,
+    "lng": -87.972173,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-52002f",
+   "cmsId": "52002F",
+   "name": "Tomah VA Medical Center",
+   "address": "500 East Veterans Street, Tomah, WI 54660",
+   "city": "Tomah",
+   "state": "WI",
+   "phone": "(608) 372-3971",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 44.000993,
+    "lng": -90.509203,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-51002f",
+   "cmsId": "51002F",
+   "name": "Beckley VA Medical Center",
+   "address": "200 Veterans Avenue, Beckley, WV 25801",
+   "city": "Beckley",
+   "state": "WV",
+   "phone": "(304) 255-2121",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 37.765749,
+    "lng": -81.192448,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-51003f",
+   "cmsId": "51003F",
+   "name": "Clarksburg VA Medical Center",
+   "address": "1 Medical Center Drive, Clarksburg, WV 26301",
+   "city": "Clarksburg",
+   "state": "WV",
+   "phone": "(304) 623-3461",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.269508,
+    "lng": -80.362643,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-51004f",
+   "cmsId": "51004F",
+   "name": "Huntington VA Medical Center",
+   "address": "1540 Spring Valley Road, Huntington, WV 25704",
+   "city": "Huntington",
+   "state": "WV",
+   "phone": "(304) 429-0241",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 38.384015,
+    "lng": -82.518091,
+    "source": "census_confirmed_by_osm"
+   }
+  },
+  {
+   "id": "us-va-51005f",
+   "cmsId": "51005F",
+   "name": "Martinsburg VA Medical Center",
+   "address": "510 Butler Ave., Martinsburg, WV 25405",
+   "city": "Martinsburg",
+   "state": "WV",
+   "phone": "(304) 263-0811",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 39.413779,
+    "lng": -77.913363,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-53004f",
+   "cmsId": "53004F",
+   "name": "Cheyenne VA Medical Center",
+   "address": "2360 E. Pershing Blvd., Cheyenne, WY 82001",
+   "city": "Cheyenne",
+   "state": "WY",
+   "phone": "(307) 778-7300",
+   "emergencyDepartment": true,
+   "pin": {
+    "lat": 41.145765,
+    "lng": -104.787489,
+    "source": "census_exact"
+   }
+  },
+  {
+   "id": "us-va-53005f",
+   "cmsId": "53005F",
+   "name": "Sheridan VA Medical Center",
+   "address": "1898 Fort Road, Sheridan, WY 82801",
+   "city": "Sheridan",
+   "state": "WY",
+   "phone": "(307) 672-1675",
+   "emergencyDepartment": false,
+   "pin": {
+    "lat": 44.828871,
+    "lng": -106.983393,
+    "source": "osm_va_hospital"
+   }
+  }
+ ]
+}

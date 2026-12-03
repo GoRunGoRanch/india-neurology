@@ -2,10 +2,12 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import type { Readiness } from "@/lib/attestation";
 import type { ClaimStatus } from "@/lib/data/pilot/types";
 import { haversineKm } from "@/lib/data/search";
 import type { Dictionary, Locale } from "@/lib/i18n";
 import { Icon } from "./Icon";
+import { ReadinessStrip } from "./ReadinessStrip";
 
 export interface Centre {
   id: string;
@@ -19,8 +21,8 @@ export interface Centre {
   thrombolysis: ClaimStatus | null;
   thrombectomy: ClaimStatus | null;
   team24x7: boolean;
-  /** Set when a hospital director's answers were confirmed by a KneeTie reviewer. */
-  hospitalConfirmed: { on: string; imaging: ("ct_noncontrast" | "cta_head_neck" | "ct_perfusion")[]; referral: ("road" | "air")[] | null } | null;
+  /** The six stroke services at a glance; hospital-confirmed answers override public evidence. */
+  readiness: Readiness;
 }
 
 type Located = { state: "idle" | "locating" | "denied" } | { state: "ok"; lat: number; lng: number };
@@ -50,15 +52,7 @@ function CentreCard({ c, status, t, lang, km }: { c: Centre; status: ClaimStatus
         {c.pin && !c.pin.verified && <span>{t.finder.pinUnverified}</span>}
         {c.team24x7 && <span>{t.finder.team24x7}</span>}
       </p>
-      {c.hospitalConfirmed && (
-        <p className="flex flex-wrap items-center gap-1.5 text-xs">
-          <span className="font-semibold text-run-700">{t.verify.confirmedBy}:</span>
-          {c.hospitalConfirmed.imaging.map((i) => <span key={i} className="rounded-full bg-run-100 px-2 py-0.5 font-semibold text-run-700">{t.verify.chips[i]}</span>)}
-          {c.hospitalConfirmed.referral && c.hospitalConfirmed.referral.length > 0 && (
-            <span className="rounded-full bg-go-50 px-2 py-0.5 text-go-700">{t.verify.capabilities.evt_referral}: {c.hospitalConfirmed.referral.map((m) => t.verify.transfer[m]).join(", ")}</span>
-          )}
-        </p>
-      )}
+      <ReadinessStrip r={c.readiness} t={t} />
       <div className="flex flex-wrap gap-2">
         <a href={navigateHref(c)} target="_blank" rel="noopener noreferrer" className="btn-primary">
           <Icon name="pin" className="h-4 w-4" /> {t.finder.navigate}
@@ -71,7 +65,7 @@ function CentreCard({ c, status, t, lang, km }: { c: Centre; status: ClaimStatus
           <span className="self-center text-sm italic text-ink-muted">{t.finder.noPhone}</span>
         )}
         <Link href={`/${lang}/hospitals/${c.id}`} className="self-center text-sm font-semibold text-go-700 hover:underline">{t.finder.profile} →</Link>
-        {!c.hospitalConfirmed && (
+        {!c.readiness.confirmedOn && (
           <Link href={`/${lang}/hospitals/${c.id}/verify`} className="self-center text-xs text-ink-muted underline hover:text-go-700">{t.verify.button}</Link>
         )}
       </div>
@@ -131,6 +125,7 @@ export function StrokeCentreFinder({ centres, cities, t, lang }: { centres: Cent
         </button>
         <p className="text-xs text-ink-muted">{loc.state === "denied" ? t.finder.locationDenied : t.finder.locationPrivacy}</p>
       </div>
+      <p className="text-xs text-ink-muted">{t.world.legend}</p>
 
       {sections.map((s) => {
         const list = section(s.key);

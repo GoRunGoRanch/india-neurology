@@ -3,6 +3,7 @@
 import { parseAnswers } from "@/lib/attestation";
 import { repository } from "@/lib/data/repository";
 import { supabaseAnonKey, supabaseConfigured, supabaseUrl } from "@/lib/supabase/config";
+import { findWorldHospital } from "@/lib/world";
 
 export type SubmitState = { status: "sent" | "missing" | "error" | "unavailable" } | null;
 
@@ -18,14 +19,15 @@ export async function submitAttestation(_prev: SubmitState, form: FormData): Pro
   if (!supabaseConfigured) return { status: "unavailable" };
 
   const hospitalId = text(form, "hospitalId", 120);
-  const facility = await repository.facility(hospitalId);
+  const listed = await repository.facility(hospitalId);
+  const facility = listed && !listed.isDemo ? listed : findWorldHospital(hospitalId);
   const answers = parseAnswers(form);
   const name = text(form, "name", 120);
   const designation = text(form, "designation", 120);
   const email = text(form, "email", 200);
   const phone = text(form, "phone", 30);
   const valid =
-    facility && !facility.isDemo && answers && name.length >= 2 && designation.length >= 2 &&
+    facility && answers && name.length >= 2 && designation.length >= 2 &&
     /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && phone.replace(/\D/g, "").length >= 6 && form.get("declaration") === "yes";
   if (!valid) return { status: "missing" };
 

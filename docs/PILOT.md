@@ -121,14 +121,15 @@ Scheduled research re-checks: model usage per city run, roughly tens of dollars,
 ## Hospital director verification (Verify button)
 
 Every listed hospital has a **Verify** button (hospital page and stroke-centre finder) that opens
-`/[lang]/hospitals/<id>/verify`. A hospital director answers six questions for their campus:
+`/[lang]/hospitals/<id>/verify`. A hospital director answers seven questions for their campus:
 
 1. CT brain without contrast
 2. CT angiogram (CTA) of head and neck
 3. CT perfusion
-4. Clot-busting medicine (tenecteplase and/or alteplase)
-5. Thrombectomy done on site
-6. Transfer for thrombectomy elsewhere (road ambulance and/or air), with the usual receiving centre
+4. MRI-based wake-up stroke protocol (added 2026-12; older confirmations show it as "not asked yet")
+5. Clot-busting medicine (tenecteplase and/or alteplase)
+6. Thrombectomy done on site
+7. Transfer for thrombectomy elsewhere (road ambulance and/or air), with the usual receiving centre
 
 Each is answered "Yes, 24×7", "Yes, but not 24×7" or "No", with name, designation, official email
 and phone (never published).
@@ -136,9 +137,19 @@ and phone (never published).
 **Anyone can submit the form**, so nothing is published until a reviewer approves it in
 `/review` → *Hospital verification requests*. Before approving, call the hospital's official
 number and confirm the person and the answers; the approval note (required) records how. Once
-approved, the hospital page shows "Confirmed by the hospital", the finder shows the confirmed
-imaging, and a "No" for clot-busting or thrombectomy removes the hospital from that list.
+approved, the hospital page shows "Confirmed by the hospital", every finder card's six-item strip
+(clot-busting, CT, CTA, CT perfusion, MRI wake-up, thrombectomy) shows the confirmed answers, and a "No" for clot-busting or thrombectomy removes the hospital from that list.
 
 **One-time setup:** run `supabase/migrations/0003_hospital_attestations.sql` in the Supabase SQL
 editor. Until then the form says verification is not open yet and the review queue shows a
 reminder.
+
+## World Stroke Map: United States (VA)
+
+`/[lang]/stroke-centres` is the World Stroke Map, with a country picker (India, United States,
+another country), defaulting to the visitor's country from Vercel's `x-vercel-ip-country` header.
+The US map lists every Veterans Health Administration hospital from the CMS Hospital General
+Information file, built by `scripts/build_va.py` into `src/lib/world/va-hospitals.json`. VA
+hospitals use the same Verify flow (ids `us-va-<cms id>`). To refresh: download the CMS CSV,
+geocode with the US Census batch geocoder, cross-check approximate matches against OpenStreetMap,
+and rerun the script (see its docstring).

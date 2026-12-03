@@ -17,6 +17,25 @@ export default async function Home({ params }: { params: { lang: Locale } }) {
 
   return (
     <>
+      {/* World Stroke Map: the front door */}
+      <section className="bg-gradient-to-b from-go-50 to-paper">
+        <div className="container-page pt-10 sm:pt-14">
+          <Link href={`/${lang}/stroke-centres`} className="group grid gap-5 rounded-3xl border border-go-200 bg-white p-6 shadow-sm sm:grid-cols-[1fr_auto] sm:items-center sm:p-8">
+            <span>
+              <span className="eyebrow">KneeTie GoRunGo</span>
+              <span className="mt-3 block text-3xl font-bold leading-tight sm:text-5xl">{t.world.homeTitle}</span>
+              <span className="mt-3 block max-w-3xl text-lg text-ink-soft">{t.world.homeBody}</span>
+              <span className="mt-4 flex flex-wrap gap-1.5 text-xs font-semibold">
+                {(["clotBusting", "ct_noncontrast", "cta_head_neck", "ct_perfusion", "mri_wakeup", "thrombectomy"] as const).map((c) => (
+                  <span key={c} className="rounded-full bg-run-100 px-2 py-0.5 text-run-700">{t.verify.chips[c]}</span>
+                ))}
+              </span>
+            </span>
+            <span className="btn-primary min-h-[52px] text-base group-hover:opacity-90"><Icon name="pin" className="h-5 w-5" /> {t.world.homeCta}</span>
+          </Link>
+        </div>
+      </section>
+
       {/* Hero — warm gradient and bold multi-colour headline from reference 2 */}
       <section className="relative overflow-hidden bg-gradient-to-b from-kneetie-50 via-paper to-paper">
         <div className="container-page section">

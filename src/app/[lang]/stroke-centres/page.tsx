@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { headers } from "next/headers";
 import { StrokeCentreFinder, type Centre } from "@/components/StrokeCentreFinder";
+import { VaFinder } from "@/components/VaFinder";
 import { Icon } from "@/components/Icon";
 import { CandidateNotice } from "@/components/Trust";
-import { confirms, fetchApprovedAttestations, latestByHospital, type PublicAttestation } from "@/lib/attestation";
+import { confirms, fetchApprovedAttestations, latestByHospital, readiness, type PublicAttestation } from "@/lib/attestation";
 import { repository } from "@/lib/data/repository";
 import type { Facility } from "@/lib/data/types";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { site } from "@/lib/site";
 import { findCity } from "@/lib/taxonomy";
+import { COUNTRIES, VA_EMERGENCY_GUIDANCE_URL, VA_HOSPITALS, VA_SOURCE, countryFromHeader, isCountry, type Country } from "@/lib/world";
 
 export async function generateMetadata({ params }: { params: { lang: Locale } }): Promise<Metadata> {
   const t = getDictionary(params.lang);
-  return { title: t.finder.title, description: t.finder.subtitle, robots: repository.usingCandidateData ? { index: false } : undefined };
+  return { title: t.world.title, description: t.world.subtitle };
 }
 
 /** Dropdown options cannot carry the English caption line, so non-English options include the English name. */
@@ -30,7 +34,10 @@ function toCentre(f: Facility, a: PublicAttestation | undefined): Centre {
   };
   const caps = a?.answers.capabilities;
   return {
-    hospitalConfirmed: a ? { on: a.reviewed_at, imaging: (["ct_noncontrast", "cta_head_neck", "ct_perfusion"] as const).filter((c) => confirms(a, c)), referral: confirms(a, "evt_referral") ? a.answers.transferModes : null } : null,
+    readiness: readiness(a, {
+      thrombolysis: Boolean(researched("thrombolysis")) && researched("thrombolysis") !== "disputed",
+      thrombectomy: Boolean(researched("thrombectomy")) && researched("thrombectomy") !== "disputed",
+    }),
     id: f.id,
     stateCode: f.stateCode,
     citySlug: f.citySlug,
@@ -44,11 +51,86 @@ function toCentre(f: Facility, a: PublicAttestation | undefined): Centre {
   };
 }
 
-export default async function StrokeCentresPage({ params }: { params: { lang: Locale } }) {
+type Props = { params: { lang: Locale }; searchParams: { country?: string } };
+
+/** ?country= wins; otherwise the visitor's country, then the site language (Indian languages → India). */
+function pickCountry(searchParam: string | undefined, lang: Locale): Country {
+  if (isCountry(searchParam)) return searchParam;
+  return countryFromHeader(headers().get("x-vercel-ip-country")) ?? (lang === "en" ? "us" : "in");
+}
+
+export default async function StrokeCentresPage({ params, searchParams }: Props) {
   const lang = params.lang;
   const t = getDictionary(lang);
-  const [results, attestations] = await Promise.all([repository.search({ type: "hospital" }), fetchApprovedAttestations()]);
-  const byHospital = latestByHospital(attestations);
+  const w = t.world;
+  const country = pickCountry(searchParams.country, lang);
+  const attestations = latestByHospital(await fetchApprovedAttestations());
+  const tabs: Record<Country, { name: string; body: string }> = {
+    in: { name: w.india, body: w.indiaBody },
+    us: { name: w.us, body: w.usBody },
+    other: { name: w.other, body: w.otherBody },
+  };
+
+  return (
+    <div className="container-page section max-w-5xl space-y-6">
+      <header className="space-y-2">
+        <h1 className="text-3xl sm:text-4xl">{w.title}</h1>
+        <p className="text-ink-soft">{w.subtitle}</p>
+      </header>
+
+      <nav aria-label={w.countryLabel} className="grid gap-3 sm:grid-cols-3">
+        {COUNTRIES.map((c) => (
+          <Link
+            key={c}
+            href={`/${lang}/stroke-centres?country=${c}`}
+            aria-current={c === country ? "page" : undefined}
+            className={`rounded-2xl border p-4 transition ${c === country ? "border-go-600 bg-go-50 ring-2 ring-go-600" : "border-slate-200 bg-white hover:border-go-300"}`}
+          >
+            <span className="block text-lg font-bold">{tabs[c].name}</span>
+            <span className="mt-1 block text-sm text-ink-soft">{tabs[c].body}</span>
+          </Link>
+        ))}
+      </nav>
+
+      {country === "in" && <IndiaMap lang={lang} t={t} attestations={attestations} />}
+      {country === "us" && (
+        <>
+          <section aria-labelledby="call-first" className="rounded-3xl bg-alert-600 p-5 text-white sm:p-6">
+            <h2 id="call-first" className="flex items-center gap-2 text-xl sm:text-2xl"><Icon name="alert" className="h-6 w-6" />{w.usEmergencyTitle}</h2>
+            <p className="mt-1 text-white/90">{w.usEmergencyBody}</p>
+            <div className="mt-4"><a href="tel:911" className="btn bg-white text-alert-700 hover:bg-alert-50"><Icon name="phone" className="h-4 w-4" /> {w.call911}</a></div>
+          </section>
+          <section className="space-y-3">
+            <div>
+              <h2 className="text-2xl">{w.vaTitle}</h2>
+              <p className="text-sm text-ink-soft">{w.vaBody}</p>
+            </div>
+            <div className="rounded-2xl bg-go-50 p-4 text-sm text-go-700">
+              <p>{w.vaAdvice} {w.vaNotify}</p>
+              <a href={VA_EMERGENCY_GUIDANCE_URL} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block font-semibold underline">{w.vaSource} →</a>
+            </div>
+            <p className="text-xs text-ink-muted">
+              {w.count} {VA_HOSPITALS.length}. {w.source} <time dateTime={VA_SOURCE.modified}>{VA_SOURCE.modified}</time>.{" "}
+              <a href={VA_SOURCE.url} target="_blank" rel="noopener noreferrer" className="underline">data.cms.gov</a>
+            </p>
+            <VaFinder hospitals={VA_HOSPITALS.map((h) => ({ ...h, readiness: readiness(attestations.get(h.id)) }))} t={t} lang={lang} />
+          </section>
+        </>
+      )}
+      {country === "other" && (
+        <section aria-labelledby="call-first" className="rounded-3xl bg-alert-600 p-5 text-white sm:p-6">
+          <h2 id="call-first" className="flex items-center gap-2 text-xl sm:text-2xl"><Icon name="alert" className="h-6 w-6" />{w.otherTitle}</h2>
+          <p className="mt-2 text-white/90">{w.otherText}</p>
+          <Link href={`/${lang}/for-providers`} className="btn mt-4 border border-white/60 text-white hover:bg-white/10">{t.providers.title} →</Link>
+        </section>
+      )}
+    </div>
+  );
+}
+
+async function IndiaMap({ lang, t, attestations }: { lang: Locale; t: ReturnType<typeof getDictionary>; attestations: Map<string, PublicAttestation> }) {
+  const results = await repository.search({ type: "hospital" });
+  const byHospital = attestations;
   // Demo listings are never offered as places to take a stroke patient.
   const centres = results
     .map((r) => r.listing)
@@ -60,12 +142,7 @@ export default async function StrokeCentresPage({ params }: { params: { lang: Lo
   const cities = cityOptions.map((c) => c.name);
 
   return (
-    <div className="container-page section max-w-5xl space-y-6">
-      <header className="space-y-2">
-        <h1 className="text-3xl sm:text-4xl">{t.finder.title}</h1>
-        <p className="text-ink-soft">{t.finder.subtitle}</p>
-      </header>
-
+    <>
       <section aria-labelledby="call-first" className="rounded-3xl bg-alert-600 p-5 text-white sm:p-6">
         <h2 id="call-first" className="flex items-center gap-2 text-xl sm:text-2xl"><Icon name="alert" className="h-6 w-6" />{t.finder.emergencyTitle}</h2>
         <p className="mt-1 text-white/90">{t.finder.emergencyBody}</p>
@@ -83,6 +160,6 @@ export default async function StrokeCentresPage({ params }: { params: { lang: Lo
       </p>
 
       <StrokeCentreFinder centres={centres} cities={cityOptions} t={t} lang={lang} />
-    </div>
+    </>
   );
 }

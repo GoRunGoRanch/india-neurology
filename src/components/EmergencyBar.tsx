@@ -17,6 +17,10 @@ export function EmergencyBar({ t, lang }: { t: Dictionary; lang: Locale }) {
             <Icon name="phone" className="h-4 w-4" />
             {t.emergencyBar.call}
           </a>
+          <a href="tel:911" className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-white px-3 font-bold text-alert-700">
+            <Icon name="phone" className="h-4 w-4" />
+            {t.emergencyBar.callUs}
+          </a>
           <Link href={`/${lang}/emergency`} className="underline underline-offset-2">
             {t.emergencyBar.whatToDo}
           </Link>

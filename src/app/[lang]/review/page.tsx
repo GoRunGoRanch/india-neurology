@@ -8,6 +8,7 @@ import { ClaimReviewForm } from "@/components/review/ClaimReviewForm";
 import { ReviewerSignIn } from "@/components/review/ReviewerSignIn";
 import { ClaimStatusBadge } from "@/components/Trust";
 import { CAPABILITIES, type AttestationAnswers } from "@/lib/attestation";
+import { findWorldHospital } from "@/lib/world";
 import { reviewMaxAgeDays, showCandidates } from "@/lib/data/mode";
 import { PILOT_DATASETS, baseClaims, hospitalId, resolveClaims, type ResolvedClaim, type ReviewDecision } from "@/lib/data/pilot";
 import type { ClaimStatus } from "@/lib/data/pilot/types";
@@ -145,7 +146,7 @@ export default async function ReviewPage({ params, searchParams }: { params: { l
           {attestations.length === 0 && !attestationsError && <p className="text-sm text-ink-muted">No requests yet.</p>}
           <ul className="divide-y divide-slate-100">
             {attestations.map((a) => {
-              const hospitalName = PILOT_DATASETS.flatMap((ds) => ds.hospitals).find((h) => hospitalId(h.key) === a.hospital_id)?.name ?? a.hospital_id;
+              const hospitalName = PILOT_DATASETS.flatMap((ds) => ds.hospitals).find((h) => hospitalId(h.key) === a.hospital_id)?.name ?? findWorldHospital(a.hospital_id)?.name ?? a.hospital_id;
               return (
                 <li key={a.id} className="grid gap-3 py-3 md:grid-cols-[1fr_minmax(0,320px)]">
                   <div className="space-y-2 text-sm">
@@ -154,7 +155,7 @@ export default async function ReviewPage({ params, searchParams }: { params: { l
                     </p>
                     <p>{a.submitter_name}, {a.submitter_designation} · <a className="text-go-700 underline" href={`mailto:${a.submitter_email}`}>{a.submitter_email}</a> · <a className="text-go-700 underline" href={`tel:${a.submitter_phone}`}>{a.submitter_phone}</a></p>
                     <ul className="grid gap-x-4 sm:grid-cols-2">
-                      {CAPABILITIES.map((c) => <li key={c}>{t.verify.capabilities[c]}: <strong>{t.verify.answers[a.answers.capabilities[c]]}</strong></li>)}
+                      {CAPABILITIES.map((c) => <li key={c}>{t.verify.capabilities[c]}: <strong>{a.answers.capabilities[c] ? t.verify.answers[a.answers.capabilities[c]!] : t.verify.notAnswered}</strong></li>)}
                     </ul>
                     {a.answers.agents.length > 0 && <p>Medicine: {a.answers.agents.join(", ")}</p>}
                     {(a.answers.transferModes.length > 0 || a.answers.referralCentre) && <p>Transfer: {a.answers.transferModes.join(", ")}{a.answers.referralCentre && ` → ${a.answers.referralCentre}`}</p>}

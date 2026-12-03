@@ -5,7 +5,7 @@
 import { localise } from "./i18n/labels";
 
 export const site = {
-  name: localise({ en: "KneeTie India", hi: "KneeTie इंडिया" }),
+  name: localise({ en: "KneeTie GoRunGo World Stroke Map", hi: "KneeTie GoRunGo विश्व स्ट्रोक मैप" }),
   shortName: "KneeTie",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   educationPartner: "KneeTie GoRunGo",
